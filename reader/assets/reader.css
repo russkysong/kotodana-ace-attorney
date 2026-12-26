@@ -159,7 +159,8 @@ a.bar-button[aria-disabled] { opacity: .3; cursor: default; }
 .hit-scene { display: block; color: var(--muted); font-size: .7rem; }
 .hit-speaker { color: var(--accent); font-weight: 600; }
 .is-search-hit { box-shadow: inset 3px 0 0 color-mix(in srgb, var(--accent) 45%, transparent); }
-.is-search-current { box-shadow: inset 3px 0 0 var(--accent); background-color: color-mix(in srgb, var(--accent) 12%, var(--surface)) !important; }
+/* The browser's own jump to #L12 comes after ours; the margin keeps the line clear of sticky fold titles. */
+.is-search-current { scroll-margin-block: 40vh; box-shadow: inset 3px 0 0 var(--accent); background-color: color-mix(in srgb, var(--accent) 12%, var(--surface)) !important; }
 
 /* Script */
 #reading-area { max-width: 42rem; margin: 0 auto; overflow-x: clip; }
@@ -434,6 +435,7 @@ dialog ul { margin: 0; padding: 0; overflow: auto; list-style: none; }
   #scene-place { min-width: 2.7rem; }
   .reader-settings, .reader-search { position: static; }
   .settings-panel, .search-panel { top: calc(100% + .375rem); right: var(--edge); }
+  #search-elsewhere ol { max-height: 25vh; }
   .search-row button { min-height: 2.3rem; padding: .4rem .6rem; font-size: .78rem; }
   #glossary-card {
     inset: auto .75rem max(.75rem, env(safe-area-inset-bottom)) .75rem !important;
