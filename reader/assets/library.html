@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>$title</title>
+  <script>try { const theme = localStorage.getItem('ace-attorney.theme'); if (theme) document.documentElement.dataset.theme = theme; } catch (error) {}</script>
+  <link rel="stylesheet" href="assets/library.css">
+  <style>
+$colors
+  </style>
+</head>
+<body class="contents-closed" data-game="$game">
+  <iframe name="reader-frame" title="本文" src="$first"></iframe>
+  <button type="button" id="backdrop" tabindex="-1" aria-hidden="true"></button>
+  <aside aria-label="目次">
+    <div class="contents-head">
+      <strong>$title</strong>
+      <a href="index.html">作品一覧</a>
+    </div>
+    <nav>
+      <ol>
+$cases
+      </ol>
+    </nav>
+  </aside>
+  <script src="assets/library.js"></script>
+</body>
+</html>

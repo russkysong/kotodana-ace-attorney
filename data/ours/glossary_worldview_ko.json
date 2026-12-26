@@ -1,0 +1,4745 @@
+{
+ "entries": {
+  "KG-8号事件␟けーじーはちごうじけん": {
+   "lemma": "ＫＧ－８号事件",
+   "reading": "けーじーはちごうじけん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "KG-8호 사건"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "코드피아 대사관 직원이 살해된 사건. 검사 1의 현재에서 10년 전 일이며, 그날 밤 대사관에 야타가라스가 나타났다."
+  },
+  "ぬすみちゃん␟ぬすみちゃん": {
+   "lemma": "ぬすみちゃん",
+   "reading": "ぬすみちゃん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "누스미짱"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "미쿠모가 들고 다니는 기계. 정보를 입력하면 사건 당시의 현장을 입체 영상으로 재현한다. 이름은 盗み(훔치기)에서 왔다."
+  },
+  "アレバスト␟あればすと": {
+   "lemma": "アレバスト",
+   "reading": "あればすと",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "알레바스트"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "유럽의 작은 나라. 코드피아 공국이 갈라져 생긴 두 나라 가운데 하나로, 다른 하나는 바발이다."
+  },
+  "アレバスト大使館␟あればすとたいしかん": {
+   "lemma": "アレバスト大使館",
+   "reading": "あればすとたいしかん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "알레바스트 대사관"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "알레바스트 왕국의 대사관. 영세 중립 극장을 사이에 두고 바발 대사관과 이어져 있다."
+  },
+  "アレバスト王国␟あればすとおうこく": {
+   "lemma": "アレバスト王国",
+   "reading": "あればすとおうこく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "알레바스트 왕국"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "유럽의 작은 나라. 코드피아 공국이 갈라져 생긴 두 나라 가운데 하나로, 다른 하나는 바발 공화국이다."
+  },
+  "コードピア␟こーどぴあ": {
+   "lemma": "コードピア",
+   "reading": "こーどぴあ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "코드피아"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "유럽에 있던 나라. 지금은 알레바스트와 바발 두 나라로 갈라졌다. 나비와 꽃이 나라의 상징이다."
+  },
+  "コードピア公国␟こーどぴあこうこく": {
+   "lemma": "コードピア公国",
+   "reading": "こーどぴあこうこく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "코드피아 공국"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "유럽에 있던 나라. 지금은 알레바스트 왕국과 바발 공화국으로 갈라졌다. 나비와 꽃이 나라의 상징이다."
+  },
+  "コードピア大使館␟こーどぴあたいしかん": {
+   "lemma": "コードピア大使館",
+   "reading": "こーどぴあたいしかん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "코드피아 대사관"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "코드피아 공국의 대사관. KG-8호 사건이 일어난 곳이다."
+  },
+  "ゴーユー航空␟ごーゆーこうくう": {
+   "lemma": "ゴーユー航空",
+   "reading": "ごーゆーこうくう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "고유 항공"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "검사 1에서 미츠루기가 귀국할 때 탄 비행기의 항공사."
+  },
+  "タイホくん␟たいほくん": {
+   "lemma": "タイホくん",
+   "reading": "たいほくん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "타이호군"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "경찰관이 직접 만든 경찰 마스코트. 처음에는 한 경찰관의 자작 캐릭터였지만 뒤에 널리 알려진다. 이름은 逮捕(체포)에서 왔다."
+  },
+  "ダイカイ␟だいかい": {
+   "lemma": "ダイカイ",
+   "reading": "だいかい",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "다이카이"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "국보 다이카이 상에 새겨진 왕의 이름."
+  },
+  "トノサマン␟とのさまん": {
+   "lemma": "トノサマン",
+   "reading": "とのさまん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토노사맨"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aa3",
+    "aai2"
+   ],
+   "about_ko": "어린이 특촬 드라마의 히어로. 네오 에도시티를 지키며 악당 아쿠다이칸과 싸운다. 殿様(영주님)와 man을 합친 이름이다."
+  },
+  "ババル␟ばばる": {
+   "lemma": "ババル",
+   "reading": "ばばる",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "바발"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "코드피아 공국이 갈라져 생긴 두 나라 가운데 하나. 다른 하나는 알레바스트다."
+  },
+  "ババル共和国␟ばばるきょうわこく": {
+   "lemma": "ババル共和国",
+   "reading": "ばばるきょうわこく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "바발 공화국"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "코드피아 공국이 갈라져 생긴 두 나라 가운데 하나. 다른 하나는 알레바스트 왕국이다."
+  },
+  "ババル大使館␟ばばるたいしかん": {
+   "lemma": "ババル大使館",
+   "reading": "ばばるたいしかん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "바발 대사관"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "바발 공화국의 대사관. 영세 중립 극장을 사이에 두고 알레바스트 대사관과 이어져 있다."
+  },
+  "バンドーランド␟ばんどーらんど": {
+   "lemma": "バンドーランド",
+   "reading": "ばんどーらんど",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "반도랜드"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa3"
+   ],
+   "about_ko": "호텔 반도가 이웃 동네를 사들여 지은 대형 놀이공원."
+  },
+  "ヒメサマン␟ひめさまん": {
+   "lemma": "ヒメサマン",
+   "reading": "ひめさまん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "히메사맨"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aai2"
+   ],
+   "about_ko": "토노사맨에 이어 나온 히어로. 姫様(공주님)와 man을 합친 이름이다."
+  },
+  "プロトタイホ␟ぷろとたいほ": {
+   "lemma": "プロトタイホ",
+   "reading": "ぷろとたいほ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "프로토 타이호"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "타이호군의 시제품이라는 설정의 캐릭터. プロト는 prototype을 줄인 말이다."
+  },
+  "プロトタイホくん␟ぷろとたいほくん": {
+   "lemma": "プロトタイホくん",
+   "reading": "ぷろとたいほくん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "프로토 타이호군"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "타이호군의 시제품이라는 설정의 캐릭터. プロト는 prototype을 줄인 말이다."
+  },
+  "ボルジニア␟ぼるじにあ": {
+   "lemma": "ボルジニア",
+   "reading": "ぼるじにあ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "볼지니아"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "작품 속의 나라. 보르지니아어라는 고유한 말을 쓴다."
+  },
+  "ボルジニア共和国␟ぼるじにあきょうわこく": {
+   "lemma": "ボルジニア共和国",
+   "reading": "ぼるじにあきょうわこく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "볼지니아 공화국"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "작품 속의 나라. 보르지니아어라는 고유한 말을 쓴다."
+  },
+  "ヤタガラス␟やたがらす": {
+   "lemma": "ヤタガラス",
+   "reading": "やたがらす",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "야타가라스"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "정체를 알 수 없는 신출귀몰한 대도둑. 부정의 증거만 훔쳐 세상에 알려 의적으로도 불린다. 이름은 일본 신화의 세 발 까마귀 八咫烏에서 왔다."
+  },
+  "ワカサマン␟わかさまん": {
+   "lemma": "ワカサマン",
+   "reading": "わかさまん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "와카사맨"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "토노사맨과 히메사맨의 아들이라는 설정의 캐릭터. 若様(도련님)와 man을 합친 이름이다."
+  },
+  "ワルホ␟わるほ": {
+   "lemma": "ワルホ",
+   "reading": "わるほ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "와루호"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "타이호군의 라이벌인 악당 캐릭터. 이름은 ワル(악당)와 타이호를 합친 것이다."
+  },
+  "ワルホくん␟わるほくん": {
+   "lemma": "ワルホくん",
+   "reading": "わるほくん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "와루호군"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "타이호군의 라이벌인 악당 캐릭터. 이름은 ワル(악당)와 타이호를 합친 것이다."
+  },
+  "大江戸戦士トノサマン␟おおえどせんしとのさまん": {
+   "lemma": "大江戸戦士トノサマン",
+   "reading": "おおえどせんしとのさまん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "오에도 전사 토노사맨"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aai2"
+   ],
+   "about_ko": "마요이가 열광하는 어린이 특촬 드라마의 정식 제목."
+  },
+  "天野河コンツェルン␟あまのがわこんつぇるん": {
+   "lemma": "天野河コンツェルン",
+   "reading": "あまのがわこんつぇるん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "아마노가와 콘체른"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "아마노가와 조이치로가 총수로 있는 대기업 집단. 天の川(은하수)와 소리가 같은 이름이다."
+  },
+  "成歩堂法律事務所␟なるほどうほうりつじむしょ": {
+   "lemma": "成歩堂法律事務所",
+   "reading": "なるほどうほうりつじむしょ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "나루호도 법률사무소"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "나루호도 류이치가 운영하는 변호사 사무소."
+  },
+  "星影法律事務所␟ほしかげほうりつじむしょ": {
+   "lemma": "星影法律事務所",
+   "reading": "ほしかげほうりつじむしょ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "호시카게 법률사무소"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa3"
+   ],
+   "about_ko": "원로 변호사 호시카게 우추노스케의 사무소. 치히로도 한때 여기서 일했다."
+  },
+  "第2のKG-8号事件␟だいにのけーじーはちごうじけん": {
+   "lemma": "第２のＫＧ－８号事件",
+   "reading": "だいにのけーじーはちごうじけん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "제2의 KG-8호 사건"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "검사 1의 현재에서 7년 전에 일어난 살인 사건. KG-8호 사건과 이어져 있다고 여겨져 이렇게 불린다."
+  },
+  "綾里法律事務所␟あやさとほうりつじむしょ": {
+   "lemma": "綾里法律事務所",
+   "reading": "あやさとほうりつじむしょ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "아야사토 법률사무소"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "아야사토 치히로가 소장으로 있는 변호사 사무소. 신참 시절의 나루호도가 여기서 일했다."
+  },
+  "西鳳民国␟せいほうみんこく": {
+   "lemma": "西鳳民国",
+   "reading": "せいほうみんこく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "서봉민국"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1",
+    "aai2"
+   ],
+   "about_ko": "아시아의 작은 나라. 국제경찰 수사관 로우의 고국이며, 국기에는 봉황을 본뜬 상징이 있다."
+  },
+  "西鳳民国時間␟せいほうみんこくじかん": {
+   "lemma": "西鳳民国時間",
+   "reading": "せいほうみんこくじかん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "서봉민국 시간"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1",
+    "aai2"
+   ],
+   "about_ko": "서봉민국의 표준시. 검사 1의 비행기 안에서는 시각을 이 시간에 맞춘다."
+  },
+  "逆転検事␟ぎゃくてんけんじ": {
+   "lemma": "逆転検事",
+   "reading": "ぎゃくてんけんじ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "역전검사"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "이 시리즈의 제목. 검사 미츠루기 레이지가 주인공이다."
+  },
+  "逆転裁判␟ぎゃくてんさいばん": {
+   "lemma": "逆転裁判",
+   "reading": "ぎゃくてんさいばん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "역전재판"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aa1"
+   ],
+   "about_ko": "이 시리즈의 제목. 변호사 나루호도 류이치가 주인공이다."
+  },
+  "ダイカイ像␟だいかいぞう": {
+   "lemma": "ダイカイ像",
+   "reading": "だいかいぞう",
+   "pos_ko": "고유명사 · 세계관",
+   "meanings_ko": [
+    "다이카이 상"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "먼 옛 나라의 건국자가 가지고 있었다는 국보 조각상. 알레바스트와 바발이 서로 자기 것이 진품이라고 주장한다."
+  },
+  "ババルインク␟ばばるいんく": {
+   "lemma": "ババルインク",
+   "reading": "ばばるいんく",
+   "pos_ko": "고유명사 · 세계관",
+   "meanings_ko": [
+    "바발 잉크"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "바발 공화국의 특산품인 잉크. 바발에서 나는 기름 白晶油로 만든다."
+  },
+  "ナルホドー␟なるほどー": {
+   "lemma": "ナルホドー",
+   "reading": "なるほどー",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "나루호도"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3",
+    "aa1"
+   ]
+  },
+  "ギャラクティカ␟ぎゃらくてぃか": {
+   "lemma": "ギャラクティカ",
+   "reading": "ぎゃらくてぃか",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "갤럭티카"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ],
+   "about_ko": "마술사 맥스 갤럭티카의 이름. 본명처럼 부를 때는 막시밀리언 갤럭티카라고 한다."
+  },
+  "ミリカ␟みりか": {
+   "lemma": "ミリカ",
+   "reading": "みりか",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "미리카"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ]
+  },
+  "ハニイ␟はにい": {
+   "lemma": "ハニイ",
+   "reading": "はにい",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "허니"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ]
+  },
+  "マコクン␟まこくん": {
+   "lemma": "マコクン",
+   "reading": "まこくん",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "마코 군"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "オートロ␟おーとろ": {
+   "lemma": "オートロ",
+   "reading": "おーとろ",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "오토로"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ]
+  },
+  "修験者␟しゅげんしゃ": {
+   "lemma": "修験者",
+   "reading": "しゅげんしゃ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "수험자"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "영력을 닦는 수행자. 원래는 산에서 수행하는 일본 산악 신앙의 수도자를 말한다."
+  },
+  "ユーサク␟ゆーさく": {
+   "lemma": "ユーサク",
+   "reading": "ゆーさく",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "유사쿠"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ]
+  },
+  "ゼニトラ␟ぜにとら": {
+   "lemma": "ゼニトラ",
+   "reading": "ぜにとら",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "제니토라"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ]
+  },
+  "アイガ␟あいが": {
+   "lemma": "アイガ",
+   "reading": "あいが",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "아이가"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ]
+  },
+  "リューイチ␟りゅーいち": {
+   "lemma": "リューイチ",
+   "reading": "りゅーいち",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "류이치"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ]
+  },
+  "チヒロ␟ちひろ": {
+   "lemma": "チヒロ",
+   "reading": "ちひろ",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "치히로"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aa3"
+   ]
+  },
+  "キリオ␟きりお": {
+   "lemma": "キリオ",
+   "reading": "きりお",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "기리오"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "ブスジマ␟ぶすじま": {
+   "lemma": "ブスジマ",
+   "reading": "ぶすじま",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "부스지마"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ]
+  },
+  "サイコ・ロック␟さいころっく": {
+   "lemma": "サイコ・ロック",
+   "reading": "さいころっく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "사이코 록"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "상대가 비밀을 숨길 때 나루호도의 눈에 보이는 마음의 자물쇠. 영력이 깃든 곡옥 덕분에 보이며, 증거를 들이대면 풀린다."
+  },
+  "さいころ錠␟さいころじょう": {
+   "lemma": "さいころ錠",
+   "reading": "さいころじょう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "주사위 자물쇠"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "미츠루기가 사이코 록을 부르는 이름. サイコ・ロック를 さいころ(주사위)로 잘못 알아들은 것이다."
+  },
+  "からくり錠␟からくりじょう": {
+   "lemma": "からくり錠",
+   "reading": "からくりじょう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "장치 자물쇠"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "쿠라인에 전해 오는 보물 자물쇠. 열쇠 구멍이 없고 잠그는 방법이 수백 가지라, 풀려면 시간이 오래 걸린다."
+  },
+  "倉院␟くらいん": {
+   "lemma": "倉院",
+   "reading": "くらいん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "쿠라인"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "영매사 집안 아야사토 가문의 본거지 이름. 유파와 마을 이름에 함께 쓰인다."
+  },
+  "倉院の里␟くらいんのさと": {
+   "lemma": "倉院の里",
+   "reading": "くらいんのさと",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "쿠라인의 마을"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "깊은 산속에 있는 아야사토 가문의 마을. 마요이의 고향이며 영매사의 골짜기라고도 불린다."
+  },
+  "倉院流␟くらいんりゅう": {
+   "lemma": "倉院流",
+   "reading": "くらいんりゅう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "쿠라인류"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "아야사토 가문이 대대로 이어 온 영매의 유파."
+  },
+  "倉院流霊媒道␟くらいんりゅうれいばいどう": {
+   "lemma": "倉院流霊媒道",
+   "reading": "くらいんりゅうれいばいどう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "쿠라인류 영매도"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "죽은 이의 영혼을 자기 몸에 불러내는 아야사토 가문의 영매술. 대대로 본가의 여성이 家元(당주)을 잇는다."
+  },
+  "霊媒道␟れいばいどう": {
+   "lemma": "霊媒道",
+   "reading": "れいばいどう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "영매도"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "죽은 이의 영혼을 자기 몸에 불러내는 영매의 길. 작품에서는 쿠라인류를 가리킨다."
+  },
+  "倉院のツボ␟くらいんのつぼ": {
+   "lemma": "倉院のツボ",
+   "reading": "くらいんのつぼ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "쿠라인의 항아리"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "쿠라인 마을에 전해 오는 보물 항아리. 시조 쿄코의 영혼이 봉해져 있다고 한다."
+  },
+  "霊行道␟れいぎょうどう": {
+   "lemma": "霊行道",
+   "reading": "れいぎょうどう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "영행도"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "영력을 끌어내는 수행. 하자쿠라인에 이를 위한 도구가 모셔져 있다."
+  },
+  "霊行道場␟れいぎょうどうじょう": {
+   "lemma": "霊行道場",
+   "reading": "れいぎょうどうじょう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "영행도장"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "영력을 끌어내는 수행을 하는 도장. 하자쿠라인이 유명하다."
+  },
+  "対面の間␟たいめんのま": {
+   "lemma": "対面の間",
+   "reading": "たいめんのま",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "대면의 방"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ],
+   "about_ko": "쿠라인 마을 아야사토 저택에서 영매 의식을 치르는 방. 의뢰인이 불러낸 영혼과 만나는 곳이다."
+  },
+  "修験者の間␟しゅげんしゃのま": {
+   "lemma": "修験者の間",
+   "reading": "しゅげんしゃのま",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "수험자의 방"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "수행자들이 모여 수행하는 넓은 방."
+  },
+  "修験堂␟しゅげんどう": {
+   "lemma": "修験堂",
+   "reading": "しゅげんどう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "수험당"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "하자쿠라인의 안쪽, 奥の院에 있는 수행 건물. 다리를 건너야 갈 수 있다."
+  },
+  "修験洞␟しゅげんどう": {
+   "lemma": "修験洞",
+   "reading": "しゅげんどう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "수험동"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "하자쿠라인의 안쪽, 奥の院에 있는 동굴 수행장. 修験堂과 읽는 법이 같다."
+  },
+  "呪詞␟じゅし": {
+   "lemma": "呪詞",
+   "reading": "じゅし",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "주문"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "쿠라인류에 전하는 주문 글. 모두 여섯 장이며 병풍에 쓰여 있다."
+  },
+  "七支刀␟しちしとう": {
+   "lemma": "七支刀",
+   "reading": "しちしとう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "칠지도"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "쿠라인 마을에 전하는 보물로, 날이 일곱 갈래로 갈라진 의식용 칼. 같은 이름의 고대 칼(칠지도)이 실제로 있다."
+  },
+  "退魔のずきん␟たいまのずきん": {
+   "lemma": "退魔のずきん",
+   "reading": "たいまのずきん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "퇴마의 두건"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "악령을 막아 준다는 두건. 하자쿠라인 사람들이 쓰고 다닌다."
+  },
+  "消灯の鐘␟しょうとうのかね": {
+   "lemma": "消灯の鐘",
+   "reading": "しょうとうのかね",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "소등의 종"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "하자쿠라인에서 밤 10시에 치는 종."
+  },
+  "おぼろ橋␟おぼろばし": {
+   "lemma": "おぼろ橋",
+   "reading": "おぼろばし",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "오보로 다리"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "吾童川 위에 걸린 흔들다리. 하자쿠라인에서 奥の院으로 가는 유일한 길이다."
+  },
+  "おんぼろ橋␟おんぼろばし": {
+   "lemma": "おんぼろ橋",
+   "reading": "おんぼろばし",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "낡아빠진 다리"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "おぼろ橋를 잘못 읽은 이름. おんぼろ는 '낡아 빠진'이라는 뜻이다."
+  },
+  "吾童川␟ごどうがわ": {
+   "lemma": "吾童川",
+   "reading": "ごどうがわ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "고도강"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "おぼろ橋 아래로 흐르는 물살이 거센 강. 빠진 사람은 거의 찾을 수 없다고 한다."
+  },
+  "吾童山␟ごどうさん": {
+   "lemma": "吾童山",
+   "reading": "ごどうさん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "고도산"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "하자쿠라인이 있는 산. 약초가 많이 자라고 등산길로도 알려져 있다."
+  },
+  "葉桜院␟はざくらいん": {
+   "lemma": "葉桜院",
+   "reading": "はざくらいん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "하자쿠라인"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "깊은 산속에 있는 절 같은 수행장. 영력을 닦으려는 사람들이 묵는다."
+  },
+  "序審法廷␟じょしんほうてい": {
+   "lemma": "序審法廷",
+   "reading": "じょしんほうてい",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "서심 법정"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "작품 속 재판 제도. 늘어난 범죄를 빨리 처리하려고 만들었으며, 길어도 사흘 안에 판결이 난다."
+  },
+  "DL6号事件␟でぃーえるろくごうじけん": {
+   "lemma": "DL6号事件",
+   "reading": "でぃーえるろくごうじけん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "DL6호 사건"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aa3"
+   ],
+   "about_ko": "경찰의 분류 번호로 불리는 옛 살인 사건. 역전재판 1의 현재에서 15년 전에 일어났으며, 여러 인물의 과거와 얽혀 있다."
+  },
+  "SL9号事件␟えすえるきゅうごうじけん": {
+   "lemma": "SL9号事件",
+   "reading": "えすえるきゅうごうじけん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "SL9호 사건"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "경찰의 분류 번호로 불리는 사건. 역전재판 1의 현재에서 2년 전에 일어났으며, 세간에서는 青影事件이라고 부른다."
+  },
+  "検事・オブ・ザ・イヤー␟けんじ・おぶ・ざ・いやー": {
+   "lemma": "検事・オブ・ザ・イヤー",
+   "reading": "けんじ・おぶ・ざ・いやー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "검사 오브 더 이어"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aai1"
+   ],
+   "about_ko": "그해 가장 뛰어난 검사에게 주는 상. 상품은 방패다."
+  },
+  "警察局␟けいさつきょく": {
+   "lemma": "警察局",
+   "reading": "けいさつきょく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "경찰국"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "작품 속 경찰의 중앙 기관. 형사와 수사관이 소속되어 있다."
+  },
+  "大江戸戦士␟おおえどせんし": {
+   "lemma": "大江戸戦士",
+   "reading": "おおえどせんし",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "오에도 전사"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aa2",
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "드라마 토노사맨의 제목 앞에 붙는 말. '오에도의 전사'라는 뜻이다."
+  },
+  "小江戸剣士␟こえどけんし": {
+   "lemma": "小江戸剣士",
+   "reading": "こえどけんし",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "고에도 검사"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "토노사맨의 속편 히메사맨의 제목 앞에 붙는 말. 大江戸보다 규모가 작아졌다고 마요이가 불평한다."
+  },
+  "トノサマン・丙␟とのさまん・へい": {
+   "lemma": "トノサマン・丙",
+   "reading": "とのさまん・へい",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토노사맨 헤이"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "토노사맨 시리즈의 새 작품. 일요일 아침 8시에 방송한다. 丙은 갑·을·병의 병이다."
+  },
+  "アクダイカーン␟あくだいかーん": {
+   "lemma": "アクダイカーン",
+   "reading": "あくだいかーん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "아쿠다이칸"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aa2"
+   ],
+   "about_ko": "토노사맨의 숙적인 괴인. 이름은 시대극의 악역 悪代官(악덕 관리)을 비튼 것이다."
+  },
+  "エドシティ␟えどしてぃ": {
+   "lemma": "エドシティ",
+   "reading": "えどしてぃ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "에도시티"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aa2"
+   ],
+   "about_ko": "토노사맨 드라마에 나오는 도시 이름. 에도(도쿄의 옛 이름)에 city를 붙였다."
+  },
+  "ネオ・エドシティ␟ねお・えどしてぃ": {
+   "lemma": "ネオ・エドシティ",
+   "reading": "ねお・えどしてぃ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "네오 에도시티"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aa2"
+   ],
+   "about_ko": "토노사맨이 지키는 도시로, 드라마의 무대."
+  },
+  "ネオ・フジヤマ␟ねお・ふじやま": {
+   "lemma": "ネオ・フジヤマ",
+   "reading": "ねお・ふじやま",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "네오 후지야마"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aa2"
+   ],
+   "about_ko": "토노사맨 드라마의 배경에 그려진 산. 후지산을 비튼 이름이다."
+  },
+  "トノサマン・スピアー␟とのさまん・すぴあー": {
+   "lemma": "トノサマン・スピアー",
+   "reading": "とのさまん・すぴあー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토노사맨 스피어"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aai1"
+   ],
+   "about_ko": "토노사맨이 쓰는 창."
+  },
+  "トノサマンジュウ␟とのさまんじゅう": {
+   "lemma": "トノサマンジュウ",
+   "reading": "とのさまんじゅう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토노사만주"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "효탄호의 노점에서 파는 만주. 토노사맨과 饅頭를 합친 말장난이다."
+  },
+  "サルマゲどん␟さるまげどん": {
+   "lemma": "サルマゲどん",
+   "reading": "さるまげどん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "사루마게돈"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "에이토 촬영소의 원숭이 마스코트. 이름은 サル(원숭이)와 マゲ(상투)를 합친 것이며, アルマゲドン(아마겟돈)과도 소리가 비슷하다."
+  },
+  "忍者ナンジャ␟にんじゃなんじゃ": {
+   "lemma": "忍者ナンジャ",
+   "reading": "にんじゃなんじゃ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "닌자 난자"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "토노사맨과 인기를 다투는 닌자 히어로 드라마. 忍者와 なんじゃ(뭐냐)를 겹친 말장난이다."
+  },
+  "英都撮影所␟えいとさつえいしょ": {
+   "lemma": "英都撮影所",
+   "reading": "えいとさつえいしょ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "에이토 촬영소"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aa2",
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "토노사맨을 찍는 촬영소. 실제 촬영소 東映를 떠올리게 하는 이름이다."
+  },
+  "ヒョッシー␟ひょっしー": {
+   "lemma": "ヒョッシー",
+   "reading": "ひょっしー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "횻시"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aai2"
+   ],
+   "about_ko": "효탄호에서 목격되었다는 거대 괴생물. 네스호의 네시를 본뜬 이름이다."
+  },
+  "ベントーランド␟べんとーらんど": {
+   "lemma": "ベントーランド",
+   "reading": "べんとーらんど",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "벤토랜드"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aai1"
+   ],
+   "about_ko": "도시락 가게. 직접 담근 단무지를 자랑한다."
+  },
+  "コナカルチャー␟こなかるちゃー": {
+   "lemma": "コナカルチャー",
+   "reading": "こなかるちゃー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "코나컬처"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "코나카 마사루가 사장인 정보처리 회사. 사장의 성 小中와 culture를 합친 이름이다."
+  },
+  "カリヨーゼ␟かりよーぜ": {
+   "lemma": "カリヨーゼ",
+   "reading": "かりよーぜ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "가리요제"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3",
+    "aai1"
+   ],
+   "about_ko": "시바쿠조 토라노스케가 사장인 대부업체. 借りようぜ(빌리자)로 읽히는 말장난이다."
+  },
+  "シカバネ組␟しかばねぐみ": {
+   "lemma": "シカバネ組",
+   "reading": "しかばねぐみ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "시카바네구미"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "폭력 조직 鹿羽組를 소리대로 적은 것. 屍(시체)와 소리가 같다."
+  },
+  "鹿羽組␟しかばねぐみ": {
+   "lemma": "鹿羽組",
+   "reading": "しかばねぐみ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "시카바네구미"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "시카바네 곤타가 두목인 폭력 조직. 屍(시체)와 소리가 같다."
+  },
+  "吐麗美庵␟とれびあん": {
+   "lemma": "吐麗美庵",
+   "reading": "とれびあん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "트레비앙"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "역전재판 3에 나오는 레스토랑. 프랑스어 très bien(아주 좋다)에 한자를 붙인 이름이다."
+  },
+  "バグダス␟ばぐだす": {
+   "lemma": "バグダス",
+   "reading": "ばぐだす",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "버그다스"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3",
+    "aai2"
+   ],
+   "about_ko": "컴퓨터 소프트웨어 회사. バグ出す(버그를 내다)로 읽히는 말장난이다."
+  },
+  "カゼゴロシ・Z␟かぜごろし・ぜっと": {
+   "lemma": "カゼゴロシ・Z",
+   "reading": "かぜごろし・ぜっと",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "카제고로시 Z"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "금방 낫는다고 이름난 감기약. 風邪殺し(감기 잡이)라는 뜻이며, 대학 시절 나루호도가 애용했다."
+  },
+  "スノージドーシャ␟すのーじどーしゃ": {
+   "lemma": "スノージドーシャ",
+   "reading": "すのーじどーしゃ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "스노 자동차"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "이토노코 형사가 눈 위를 달리는 차를 부르는 말."
+  },
+  "極楽庵␟ごくらくあん": {
+   "lemma": "極楽庵",
+   "reading": "ごくらくあん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "극락암"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "おぼろ橋 가까이에 있는 산장. 이름은 극락이지만 겨울에는 몹시 춥다."
+  },
+  "高菱屋␟たかびしや": {
+   "lemma": "高菱屋",
+   "reading": "たかびしや",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "다카비시야"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "쿠라인 마을의 보물 전시회가 열린 백화점. 실제 백화점 高島屋를 떠올리게 하는 이름이다."
+  },
+  "ホテル・バンドー␟ほてる・ばんどー": {
+   "lemma": "ホテル・バンドー",
+   "reading": "ほてる・ばんどー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "호텔 반도"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "나루호도 사무소 창문 건너편에 있는 초호화 호텔."
+  },
+  "長者ラジオ␟ちょうじゃらじお": {
+   "lemma": "長者ラジオ",
+   "reading": "ちょうじゃらじお",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "부자 라디오"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "오후 1시 반부터 10분 동안 하는 라디오 프로그램. 매주 5000만 엔의 당첨 번호를 발표한다. 長者는 부자라는 뜻이다."
+  },
+  "エマノンの涙␟えまのんのなみだ": {
+   "lemma": "エマノンの涙",
+   "reading": "えまのんのなみだ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "에마논의 눈물"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "괴도 가면 마스크가 처음 훔친 보석. 푸른 다이아몬드다."
+  },
+  "仮面マスク␟かめんますく": {
+   "lemma": "仮面マスク",
+   "reading": "かめんますく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "가면 마스크"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "미술품을 노리는 괴도. 범행 전에 반드시 예고장을 보낸다. 가면과 마스크, 같은 뜻을 두 번 겹친 이름이다."
+  },
+  "クリーニング・ボンバー␟くりーにんぐ・ぼんばー": {
+   "lemma": "クリーニング・ボンバー",
+   "reading": "くりーにんぐ・ぼんばー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "클리닝 봄버"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "마코가 보았다는 CD에 적혀 있던 이름."
+  },
+  "堀田クリニック␟ほったくりにっく": {
+   "lemma": "堀田クリニック",
+   "reading": "ほったくりにっく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "홋타 클리닉"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "역전재판 2와 3에 나오는 병원."
+  },
+  "霧崎外科医院␟きりさきげかいいん": {
+   "lemma": "霧崎外科医院",
+   "reading": "きりさきげかいいん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "기리사키 외과의원"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ],
+   "about_ko": "키리사키 테츠로가 원장인 외과 병원. 의료 사고로 환자 14명이 숨졌다고 보도되었다."
+  },
+  "タチミ・サーカス␟たちみ・さーかす": {
+   "lemma": "タチミ・サーカス",
+   "reading": "たちみ・さーかす",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "다치미 서커스"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aai2"
+   ],
+   "about_ko": "마술사 맥스 갤럭티카가 독점 출연 계약을 맺은 서커스단."
+  },
+  "虎狼死家␟ころしや": {
+   "lemma": "虎狼死家",
+   "reading": "ころしや",
+   "pos_ko": "인명",
+   "meanings_ko": [
+    "고로시야"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ]
+  },
+  "勇盟大学␟ゆうめいだいがく": {
+   "lemma": "勇盟大学",
+   "reading": "ゆうめいだいがく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "유메이 대학"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "나루호도가 학생 시절에 다닌 대학."
+  },
+  "KB警備␟けーびーけいび": {
+   "lemma": "KB警備",
+   "reading": "けーびーけいび",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "KB경비"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "역전재판 3에 나오는 경비 회사."
+  },
+  "ゴドー・ブレンド␟ごどー・ぶれんど": {
+   "lemma": "ゴドー・ブレンド",
+   "reading": "ごどー・ぶれんど",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "고도 블렌드"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "고도 검사가 직접 섞어 마시는 커피. 107호처럼 번호가 붙어 있다."
+  },
+  "メチャロン␟めちゃろん": {
+   "lemma": "メチャロン",
+   "reading": "めちゃろん",
+   "pos_ko": "감탄사",
+   "meanings_ko": [
+    "완전 물론"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ],
+   "about_ko": "나츠미의 말버릇. めちゃ、もちろん(완전 물론)을 줄인 말이다."
+  },
+  "メチャリマエ␟めちゃりまえ": {
+   "lemma": "メチャリマエ",
+   "reading": "めちゃりまえ",
+   "pos_ko": "감탄사",
+   "meanings_ko": [
+    "완전 당연"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ],
+   "about_ko": "나츠미의 말버릇. めちゃ、当たり前(완전 당연)를 줄인 말이다."
+  },
+  "ズヴァリ␟ずゔぁり": {
+   "lemma": "ズヴァリ",
+   "reading": "ずゔぁり",
+   "pos_ko": "감탄사",
+   "meanings_ko": [
+    "딱 잘라"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "명탐정 호시이다케 아이가의 말버릇. ずばり(딱 잘라)를 멋 부려 발음한 것이다."
+  },
+  "ノミトール␟のみとーる": {
+   "lemma": "ノミトール",
+   "reading": "のみとーる",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "노미톨"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "벼룩을 잡는 샴푸."
+  },
+  "お!カルト␟おかると": {
+   "lemma": "お!カルト",
+   "reading": "おかると",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "오! 컬트"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "심령 이야기를 다루는 잡지. オカルト(오컬트)를 비튼 이름이다."
+  },
+  "霊媒おけさ␟れいばいおけさ": {
+   "lemma": "霊媒おけさ",
+   "reading": "れいばいおけさ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "영매 오케사"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "마요이가 부르겠다고 나서는 노래 가운데 하나."
+  },
+  "倉院音頭␟くらいんおんど": {
+   "lemma": "倉院音頭",
+   "reading": "くらいんおんど",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "쿠라인 온도"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "마요이가 부르겠다고 나서는 노래 가운데 하나."
+  },
+  "西鳳公司␟せいほうこうし": {
+   "lemma": "西鳳公司",
+   "reading": "せいほうこうし",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "서봉공사"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "서봉민국의 회사. 公司는 중국어로 회사를 뜻한다."
+  },
+  "アリフ・レッド␟ありふ・れっど": {
+   "lemma": "アリフ・レッド",
+   "reading": "ありふ・れっど",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "아리프 레드"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "검사 1과 2에 나오는 조각상의 주인공. ありふれた(흔해 빠진)와 소리가 비슷한 이름이다."
+  },
+  "アリフ・レッド像␟ありふ・れっどぞう": {
+   "lemma": "アリフ・レッド像",
+   "reading": "ありふ・れっどぞう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "아리프 레드 상"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "검사 1과 2에 나오는 조각상. ありふれた像(흔해 빠진 상)와 소리가 비슷한 이름이다."
+  },
+  "狼家␟ろうけ": {
+   "lemma": "狼家",
+   "reading": "ろうけ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "로가"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "로우 수사관의 집안. 오랫동안 서봉민국의 경찰을 이끈 명문이었지만 지금은 옛 권세를 잃었다."
+  },
+  "白晶油␟しろしょうゆ": {
+   "lemma": "白晶油",
+   "reading": "しろしょうゆ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "백정유"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "바발의 광산에서 나는 기름으로, 바발 잉크의 원료. しろしょうゆ라는 이름은 白醤油(흰 간장)와 소리가 같다."
+  },
+  "永世中立劇場␟えいせいちゅうりつげきじょう": {
+   "lemma": "永世中立劇場",
+   "reading": "えいせいちゅうりつげきじょう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "영세 중립 극장"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "알레바스트 대사관과 바발 대사관 사이에 있는 극장. 어느 나라 편도 아니라는 뜻의 이름이다."
+  },
+  "ゴーユーエアライン␟ごーゆーえあらいん": {
+   "lemma": "ゴーユーエアライン",
+   "reading": "ごーゆーえあらいん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "고유 에어라인"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "고유 항공이 기내 방송에서 쓰는 이름."
+  },
+  "ゴーユーくん␟ごーゆーくん": {
+   "lemma": "ゴーユーくん",
+   "reading": "ごーゆーくん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "고유군"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "고유 항공의 마스코트. 원숭이를 본뜬 캐릭터로, 저금통도 팔고 있다."
+  },
+  "トノサマンショー␟とのさまんしょー": {
+   "lemma": "トノサマンショー",
+   "reading": "とのさまんしょー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토노사맨 쇼"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "영세 중립 극장에서 열린 토노사맨 무대 공연."
+  },
+  "トノサマン・ソード␟とのさまん・そーど": {
+   "lemma": "トノサマン・ソード",
+   "reading": "とのさまん・そーど",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토노사맨 소드"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "토노사맨이 쓰는 검."
+  },
+  "ナンジャショー␟なんじゃしょー": {
+   "lemma": "ナンジャショー",
+   "reading": "なんじゃしょー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "난자 쇼"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "토노사맨 쇼에 이어 열리는 닌자 난자의 무대 공연."
+  },
+  "ニセヤタガラス␟にせやたがらす": {
+   "lemma": "ニセヤタガラス",
+   "reading": "にせやたがらす",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "가짜 야타가라스"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "진짜가 아닌데 야타가라스를 자처하는 인물을 미쿠모가 부르는 말."
+  },
+  "統合国␟とうごうこく": {
+   "lemma": "統合国",
+   "reading": "とうごうこく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "통합국"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "알레바스트와 바발이 다시 하나로 합쳐졌을 때의 나라를 가리키는 말."
+  },
+  "逮捕学␟たいほがく": {
+   "lemma": "逮捕学",
+   "reading": "たいほがく",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "체포학"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "로우 집안의 시조 狼子가 수천 년 전에 정리했다는, 악인을 붙잡는 방법론."
+  },
+  "大根斬り␟だいこんぎり": {
+   "lemma": "大根斬り",
+   "reading": "だいこんぎり",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "무 베기"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "토노사맨의 필살기 이름. 무를 썰듯 크게 내려 베는 동작이다."
+  },
+  "大江戸亭主␟おおえどていしゅ": {
+   "lemma": "大江戸亭主",
+   "reading": "おおえどていしゅ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "오에도 남편"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "야하리가 토노사맨을 흉내 내어 자기에게 붙인 이름. 亭主는 남편이라는 뜻이다."
+  },
+  "ダイカイ王␟だいかいおう": {
+   "lemma": "ダイカイ王",
+   "reading": "だいかいおう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "다이카이 왕"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "국보 다이카이 상에 새겨진 왕. 왕녀를 구하려고 싸웠다고 전한다."
+  },
+  "ババルナイフ␟ばばるないふ": {
+   "lemma": "ババルナイフ",
+   "reading": "ばばるないふ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "바발 나이프"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "바발 공화국의 나이프. 대사관에 장식되어 있었다."
+  },
+  "スカイマガジン␟すかいまがじん": {
+   "lemma": "スカイマガジン",
+   "reading": "すかいまがじん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "스카이 매거진"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "고유 항공 비행기에 놓인 기내 잡지."
+  },
+  "抜け忍ララバイ␟ぬけにんららばい": {
+   "lemma": "抜け忍ララバイ",
+   "reading": "ぬけにんららばい",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "탈주 닌자 랄라바이"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "미쿠모가 즐겨 듣는 노래. 抜け忍은 조직에서 달아난 닌자를 말한다."
+  },
+  "ボルモス␟ぼるもす": {
+   "lemma": "ボルモス",
+   "reading": "ぼるもす",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "보르모스"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "소를 바탕으로 만든 괴수. 영화 大怪獣ボルモス에 나온다."
+  },
+  "大怪獣ボルモス␟だいかいじゅうぼるもす": {
+   "lemma": "大怪獣ボルモス",
+   "reading": "だいかいじゅうぼるもす",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "대괴수 보르모스"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "보르모스가 나오는 괴수 영화의 제목이자, 그 괴수를 부르는 말."
+  },
+  "ビッグタワー␟びっぐたわー": {
+   "lemma": "ビッグタワー",
+   "reading": "びっぐたわー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "빅 타워"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "전망대가 있는 고층 건물. 50층에는 검사심사회가 있다."
+  },
+  "ヨクアリウム␟よくありうむ": {
+   "lemma": "ヨクアリウム",
+   "reading": "よくありうむ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "요쿠아리움"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "그림물감 같은 일용품에도 쓰이는 붉은 약품. 이름은 よくある(흔히 있는)에서 왔다."
+  },
+  "トドメサスン␟とどめさすん": {
+   "lemma": "トドメサスン",
+   "reading": "とどめさすん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토도메사슨"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "일반에는 팔지 않는 짙은 흰색 약품. 이름은 とどめを刺す(숨통을 끊다)에서 왔다."
+  },
+  "検事審査会␟けんじしんさかい": {
+   "lemma": "検事審査会",
+   "reading": "けんじしんさかい",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "검사 심사회"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "검사가 그 일에 알맞은 사람인지 심사하는 기관. 위원 11명으로 이루어진다."
+  },
+  "調達屋␟ちょうたつや": {
+   "lemma": "調達屋",
+   "reading": "ちょうたつや",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "조달꾼"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "교도소 안에서 바깥 물건을 몰래 구해 주는 사람."
+  },
+  "SS-5号事件␟えすえすごごうじけん": {
+   "lemma": "ＳＳ－５号事件",
+   "reading": "えすえすごごうじけん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "SS-5호 사건"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "검사 2의 현재에서 12년 전에 일어난 사건. 로우가 잊지 못하는 사건이다."
+  },
+  "IS-7号事件␟あいえすななごうじけん": {
+   "lemma": "ＩＳ－７号事件",
+   "reading": "あいえすななごうじけん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "IS-7호 사건"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "미츠루기의 아버지인 변호사 미츠루기 신이 마지막으로 맡은 사건."
+  },
+  "シシユリ␟ししゆり": {
+   "lemma": "シシユリ",
+   "reading": "ししゆり",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "사자백합"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "크고 노란 꽃잎을 가진 백합. 이름은 獅子(사자)와 百合(백합)를 합친 것이다."
+  },
+  "星座美術館␟せいざびじゅつかん": {
+   "lemma": "星座美術館",
+   "reading": "せいざびじゅつかん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "성좌 미술관"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "열두 별자리를 주제로 한 미술관. 정식 이름은 12성좌 미술관이다."
+  },
+  "スヤミン␟すやみん": {
+   "lemma": "スヤミン",
+   "reading": "すやみん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "스야민"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "수면제 이름. すやすや(새근새근)에서 왔다."
+  },
+  "スヤミン3Z␟すやみんすりーぜっと": {
+   "lemma": "スヤミン３Ｚ",
+   "reading": "すやみんすりーぜっと",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "스야민 3Z"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "매우 강력한 수면제. すやすや(새근새근)에서 온 이름이며, Z는 자는 모습을 나타내는 기호다."
+  },
+  "劇薬コロリ␟げきやくころり": {
+   "lemma": "劇薬コロリ",
+   "reading": "げきやくころり",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "극약 코로리"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "흰색의 독한 약."
+  },
+  "劇薬コロリX␟げきやくころりえっくす": {
+   "lemma": "劇薬コロリＸ",
+   "reading": "げきやくころりえっくす",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "극약 코로리 X"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "토도메사슨이 주성분인 흰색의 독한 약. 데리시가 일하는 회사에서 만들었다."
+  },
+  "ぶんせきくん␟ぶんせきくん": {
+   "lemma": "ぶんせきくん",
+   "reading": "ぶんせきくん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "분석군"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "이토노코 형사의 일곱 가지 도구 가운데 네 번째. 영상을 분석한다."
+  },
+  "ダンスイーツ␟だんすいーつ": {
+   "lemma": "ダンスイーツ",
+   "reading": "だんすいーつ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "댄스위츠"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "춤추면서 과자를 먹어 치우는 인물이 나오던 옛 어린이 텔레비전 프로그램. dance와 sweets를 합친 이름이다."
+  },
+  "冬の宮殿␟ふゆのきゅうでん": {
+   "lemma": "冬の宮殿",
+   "reading": "ふゆのきゅうでん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "겨울 궁전"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "12성좌 미술관의 전시실. 겨울 별자리를 전시하며, 냉동고처럼 춥다."
+  },
+  "ひのまるコロシアム␟ひのまるころしあむ": {
+   "lemma": "ひのまるコロシアム",
+   "reading": "ひのまるころしあむ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "히노마루 콜로세움"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "바닷가 쪽에 있는 대형 행사장."
+  },
+  "狩魔流␟かるまりゅう": {
+   "lemma": "狩魔流",
+   "reading": "かるまりゅう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "카르마류"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "완벽을 으뜸으로 여기는 카루마 집안의 방식."
+  },
+  "菓子道␟かしどう": {
+   "lemma": "菓子道",
+   "reading": "かしどう",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "과자도"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "카자미가 자신이 걷는 과자 만들기의 길을 부르는 말."
+  },
+  "クマクラ␟くまくら": {
+   "lemma": "クマクラ",
+   "reading": "くまくら",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "쿠마쿠라"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "미쿠모가 かまくら(눈집)를 비틀어 붙인 이름. クマ(곰)와 합친 말장난이다."
+  },
+  "カゼゴロシ␟かぜごろし": {
+   "lemma": "カゼゴロシ",
+   "reading": "かぜごろし",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "카제고로시"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "잘 듣기로 이름난 감기약 시리즈. 風邪殺し(감기 잡이)라는 뜻이다."
+  },
+  "カゼゴロシ・X␟かぜごろし・えっくす": {
+   "lemma": "カゼゴロシ・Ｘ",
+   "reading": "かぜごろし・えっくす",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "카제고로시 X"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "감기약 카제고로시 시리즈의 신제품."
+  },
+  "青影事件␟あおかげじけん": {
+   "lemma": "青影事件",
+   "reading": "あおかげじけん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "아오카게 사건"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "SL9호 사건을 세간에서 부르는 이름. 역전재판 1의 현재에서 2년 전에 일어났으며 증거 조작 의혹이 따라다닌다."
+  },
+  "ひょうたん湖␟ひょうたんこ": {
+   "lemma": "ひょうたん湖",
+   "reading": "ひょうたんこ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "효탄호"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "공원 안에 있는 호수. 괴생물 횻시의 소문으로 유명해졌다. 이름은 표주박(ひょうたん)이라는 뜻이다."
+  },
+  "長寿庵␟ちょうじゅあん": {
+   "lemma": "長寿庵",
+   "reading": "ちょうじゅあん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "초주안"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "효탄호의 보트 관리인이 할아버지 대부터 이어 왔다고 주장하는 메밀국숫집."
+  },
+  "サルマゲくん␟さるまげくん": {
+   "lemma": "サルマゲくん",
+   "reading": "さるまげくん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "사루마게군"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1",
+    "aai1",
+    "aai2"
+   ],
+   "about_ko": "에이토 촬영소의 마스코트 サルマゲどん을 미츠루기가 잘못 부르는 이름."
+  },
+  "ちょんまげブギ␟ちょんまげぶぎ": {
+   "lemma": "ちょんまげブギ",
+   "reading": "ちょんまげぶぎ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "존마게 부기"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "에이토 촬영소에서 찍는 프로그램. 촬영용 상투 가발이 분장실에 있다."
+  },
+  "武士節␟ぶしぶし": {
+   "lemma": "武士節",
+   "reading": "ぶしぶし",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "부시부시"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa1"
+   ],
+   "about_ko": "이부쿠로 타케시가 주연한 옛 영화."
+  },
+  "ゴシップランド␟ごしっぷらんど": {
+   "lemma": "ゴシップランド",
+   "reading": "ごしっぷらんど",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "가십랜드"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ],
+   "about_ko": "연예인의 소문을 다루는 잡지."
+  },
+  "ヒーロー・オブ・ヒーロー␟ひーろー・おぶ・ひーろー": {
+   "lemma": "ヒーロー・オブ・ヒーロー",
+   "reading": "ひーろー・おぶ・ひーろー",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "히어로 오브 히어로"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2"
+   ],
+   "about_ko": "그해 최고의 특촬 히어로를 뽑는 상."
+  },
+  "キャプテン・サイパン␟きゃぷてん・さいぱん": {
+   "lemma": "キャプテン・サイパン",
+   "reading": "きゃぷてん・さいぱん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "캡틴 사이판"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aai2"
+   ],
+   "about_ko": "사이판에서 왔다는 히어로. 미국에서 큰 인기라고 한다."
+  },
+  "勾玉␟まがたま": {
+   "lemma": "勾玉",
+   "reading": "まがたま",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "곡옥"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa2",
+    "aa3"
+   ],
+   "about_ko": "마요이가 부적으로 지니던 구슬. 영력이 깃들어 있어 나루호도에게 사이코 록이 보이게 한다. 곡옥 자체는 실제 있는 고대 장신구다."
+  },
+  "奥の院␟おくのいん": {
+   "lemma": "奥の院",
+   "reading": "おくのいん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "오쿠노인"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "하자쿠라인에서 おぼろ橋를 건너야 갈 수 있는 안쪽 수행장. 원래는 절이나 신사의 가장 안쪽 건물을 말한다."
+  },
+  "ボンゴラの宝冠␟ぼんごらのほうかん": {
+   "lemma": "ボンゴラの宝冠",
+   "reading": "ぼんごらのほうかん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "본고라의 보관"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "괴도 가면 마스크가 두 번째로 훔친 관."
+  },
+  "マヨイ節␟まよいぶし": {
+   "lemma": "マヨイ節",
+   "reading": "まよいぶし",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "마요이부시"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3"
+   ],
+   "about_ko": "마요이가 자기 이름을 붙인 노래."
+  },
+  "タイホちゃん␟たいほちゃん": {
+   "lemma": "タイホちゃん",
+   "reading": "たいほちゃん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "타이호짱"
+   ],
+   "source": "worldview",
+   "works": [
+    "aa3",
+    "aai1"
+   ],
+   "about_ko": "타이호군의 동료로 새로 나온 여자 마스코트."
+  },
+  "ヤタガラスのカギ␟やたがらすのかぎ": {
+   "lemma": "ヤタガラスのカギ",
+   "reading": "やたがらすのかぎ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "야타가라스의 열쇠"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "대도둑 야타가라스에 얽힌 열쇠."
+  },
+  "トノサマン・さみだれ突き␟とのさまん・さみだれづき": {
+   "lemma": "トノサマン・さみだれ突き",
+   "reading": "とのさまん・さみだれづき",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토노사맨 사미다레 찌르기"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "토노사맨 쇼에서 처음 공개할 예정이던 새 필살기. 五月雨(장맛비)처럼 잇달아 찌른다는 뜻이다."
+  },
+  "トノサマニア␟とのさまにあ": {
+   "lemma": "トノサマニア",
+   "reading": "とのさまにあ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토노사마니아"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "토노사맨의 열성 팬. トノサマン과 マニア를 합친 말이다."
+  },
+  "愛と雪国のサンバ␟あいとゆきぐにのさんば": {
+   "lemma": "愛と雪国のサンバ",
+   "reading": "あいとゆきぐにのさんば",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "사랑과 설국의 삼바"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "고유 항공 기내에서 상영할 예정이던 영화."
+  },
+  "トノサマンバルーン␟とのさまんばるーん": {
+   "lemma": "トノサマンバルーン",
+   "reading": "とのさまんばるーん",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "토노사맨 풍선"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "행사장에 띄운 커다란 토노사맨 풍선."
+  },
+  "究極のレシピ␟きゅうきょくのれしぴ": {
+   "lemma": "究極のレシピ",
+   "reading": "きゅうきょくのれしぴ",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "궁극의 레시피"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "IS-7호 사건 때 열린 과자 대회의 우승 상품."
+  },
+  "虹色光源装置␟にじいろこうげんそうち": {
+   "lemma": "虹色光源装置",
+   "reading": "にじいろこうげんそうち",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "무지개색 광원 장치"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "빛을 비추어 '빛나는 천'을 빛나게 하는 특수한 기계."
+  },
+  "ちぎれぐも␟ちぎれぐも": {
+   "lemma": "ちぎれぐも",
+   "reading": "ちぎれぐも",
+   "pos_ko": "명사",
+   "meanings_ko": [
+    "조각구름"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai2"
+   ],
+   "about_ko": "노점에서 파는 '천공 솜사탕'의 이름."
+  }
+ },
+ "phrase_entries": {
+  "ぬすみちゃん": {
+   "lemma": "ぬすみちゃん",
+   "lemma_reading": "ぬすみちゃん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぬすみちゃん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "アレバスト": {
+   "lemma": "アレバスト",
+   "lemma_reading": "あればすと",
+   "pos": [
+    "句"
+   ],
+   "reading": "あればすと",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "アレバスト大使館": {
+   "lemma": "アレバスト大使館",
+   "lemma_reading": "あればすとたいしかん",
+   "pos": [
+    "句"
+   ],
+   "reading": "あればすとたいしかん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "アレバスト王国": {
+   "lemma": "アレバスト王国",
+   "lemma_reading": "あればすとおうこく",
+   "pos": [
+    "句"
+   ],
+   "reading": "あればすとおうこく",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "コードピア": {
+   "lemma": "コードピア",
+   "lemma_reading": "こーどぴあ",
+   "pos": [
+    "句"
+   ],
+   "reading": "こーどぴあ",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "コードピア公国": {
+   "lemma": "コードピア公国",
+   "lemma_reading": "こーどぴあこうこく",
+   "pos": [
+    "句"
+   ],
+   "reading": "こーどぴあこうこく",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "コードピア大使館": {
+   "lemma": "コードピア大使館",
+   "lemma_reading": "こーどぴあたいしかん",
+   "pos": [
+    "句"
+   ],
+   "reading": "こーどぴあたいしかん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ゴーユー航空": {
+   "lemma": "ゴーユー航空",
+   "lemma_reading": "ごーゆーこうくう",
+   "pos": [
+    "句"
+   ],
+   "reading": "ごーゆーこうくう",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "タイホくん": {
+   "lemma": "タイホくん",
+   "lemma_reading": "たいほくん",
+   "pos": [
+    "句"
+   ],
+   "reading": "たいほくん",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aa3"
+   ]
+  },
+  "ダイカイ": {
+   "lemma": "ダイカイ",
+   "lemma_reading": "だいかい",
+   "pos": [
+    "句"
+   ],
+   "reading": "だいかい",
+   "works": [
+    "aai1"
+   ]
+  },
+  "トノサマン": {
+   "lemma": "トノサマン",
+   "lemma_reading": "とのさまん",
+   "pos": [
+    "句"
+   ],
+   "reading": "とのさまん",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aa3",
+    "aai2"
+   ]
+  },
+  "ババル": {
+   "lemma": "ババル",
+   "lemma_reading": "ばばる",
+   "pos": [
+    "句"
+   ],
+   "reading": "ばばる",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ババル共和国": {
+   "lemma": "ババル共和国",
+   "lemma_reading": "ばばるきょうわこく",
+   "pos": [
+    "句"
+   ],
+   "reading": "ばばるきょうわこく",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ババル大使館": {
+   "lemma": "ババル大使館",
+   "lemma_reading": "ばばるたいしかん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ばばるたいしかん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "バンドーランド": {
+   "lemma": "バンドーランド",
+   "lemma_reading": "ばんどーらんど",
+   "pos": [
+    "句"
+   ],
+   "reading": "ばんどーらんど",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa3"
+   ]
+  },
+  "ヒメサマン": {
+   "lemma": "ヒメサマン",
+   "lemma_reading": "ひめさまん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ひめさまん",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aai2"
+   ]
+  },
+  "プロトタイホ": {
+   "lemma": "プロトタイホ",
+   "lemma_reading": "ぷろとたいほ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぷろとたいほ",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "プロトタイホくん": {
+   "lemma": "プロトタイホくん",
+   "lemma_reading": "ぷろとたいほくん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぷろとたいほくん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ボルジニア": {
+   "lemma": "ボルジニア",
+   "lemma_reading": "ぼるじにあ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぼるじにあ",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ボルジニア共和国": {
+   "lemma": "ボルジニア共和国",
+   "lemma_reading": "ぼるじにあきょうわこく",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぼるじにあきょうわこく",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ヤタガラス": {
+   "lemma": "ヤタガラス",
+   "lemma_reading": "やたがらす",
+   "pos": [
+    "句"
+   ],
+   "reading": "やたがらす",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ワカサマン": {
+   "lemma": "ワカサマン",
+   "lemma_reading": "わかさまん",
+   "pos": [
+    "句"
+   ],
+   "reading": "わかさまん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ワルホ": {
+   "lemma": "ワルホ",
+   "lemma_reading": "わるほ",
+   "pos": [
+    "句"
+   ],
+   "reading": "わるほ",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ワルホくん": {
+   "lemma": "ワルホくん",
+   "lemma_reading": "わるほくん",
+   "pos": [
+    "句"
+   ],
+   "reading": "わるほくん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "大江戸戦士トノサマン": {
+   "lemma": "大江戸戦士トノサマン",
+   "lemma_reading": "おおえどせんしとのさまん",
+   "pos": [
+    "句"
+   ],
+   "reading": "おおえどせんしとのさまん",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aai2"
+   ]
+  },
+  "天野河コンツェルン": {
+   "lemma": "天野河コンツェルン",
+   "lemma_reading": "あまのがわこんつぇるん",
+   "pos": [
+    "句"
+   ],
+   "reading": "あまのがわこんつぇるん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "成歩堂法律事務所": {
+   "lemma": "成歩堂法律事務所",
+   "lemma_reading": "なるほどうほうりつじむしょ",
+   "pos": [
+    "句"
+   ],
+   "reading": "なるほどうほうりつじむしょ",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa2",
+    "aa3"
+   ]
+  },
+  "星影法律事務所": {
+   "lemma": "星影法律事務所",
+   "lemma_reading": "ほしかげほうりつじむしょ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ほしかげほうりつじむしょ",
+   "works": [
+    "aai1",
+    "aa1",
+    "aa3"
+   ]
+  },
+  "第２のＫＧ－８号事件": {
+   "lemma": "第２のＫＧ－８号事件",
+   "lemma_reading": "だいにのけーじーはちごうじけん",
+   "pos": [
+    "句"
+   ],
+   "reading": "だいにのけーじーはちごうじけん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "綾里法律事務所": {
+   "lemma": "綾里法律事務所",
+   "lemma_reading": "あやさとほうりつじむしょ",
+   "pos": [
+    "句"
+   ],
+   "reading": "あやさとほうりつじむしょ",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "西鳳民国": {
+   "lemma": "西鳳民国",
+   "lemma_reading": "せいほうみんこく",
+   "pos": [
+    "句"
+   ],
+   "reading": "せいほうみんこく",
+   "works": [
+    "aai1",
+    "aa1",
+    "aai2"
+   ]
+  },
+  "西鳳民国時間": {
+   "lemma": "西鳳民国時間",
+   "lemma_reading": "せいほうみんこくじかん",
+   "pos": [
+    "句"
+   ],
+   "reading": "せいほうみんこくじかん",
+   "works": [
+    "aai1",
+    "aa1",
+    "aai2"
+   ]
+  },
+  "逆転検事": {
+   "lemma": "逆転検事",
+   "lemma_reading": "ぎゃくてんけんじ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぎゃくてんけんじ",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "逆転裁判": {
+   "lemma": "逆転裁判",
+   "lemma_reading": "ぎゃくてんさいばん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぎゃくてんさいばん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ＫＧ－８号事件": {
+   "lemma": "ＫＧ－８号事件",
+   "lemma_reading": "けーじーはちごうじけん",
+   "pos": [
+    "句"
+   ],
+   "reading": "けーじーはちごうじけん",
+   "works": [
+    "aai1",
+    "aa1"
+   ]
+  },
+  "ダイカイ像": {
+   "lemma": "ダイカイ像",
+   "reading": "だいかいぞう",
+   "pos": [
+    "名詞",
+    "固有名詞"
+   ],
+   "works": [
+    "aai1"
+   ]
+  },
+  "ババルインク": {
+   "lemma": "ババルインク",
+   "reading": "ばばるいんく",
+   "pos": [
+    "名詞",
+    "固有名詞"
+   ],
+   "works": [
+    "aai1"
+   ]
+  },
+  "サイコ・ロック": {
+   "lemma": "サイコ・ロック",
+   "lemma_reading": "さいころっく",
+   "pos": [
+    "句"
+   ],
+   "reading": "さいころっく",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "さいころ錠": {
+   "lemma": "さいころ錠",
+   "lemma_reading": "さいころじょう",
+   "pos": [
+    "句"
+   ],
+   "reading": "さいころじょう",
+   "works": [
+    "aa3"
+   ]
+  },
+  "からくり錠": {
+   "lemma": "からくり錠",
+   "lemma_reading": "からくりじょう",
+   "pos": [
+    "句"
+   ],
+   "reading": "からくりじょう",
+   "works": [
+    "aa3"
+   ]
+  },
+  "倉院": {
+   "lemma": "倉院",
+   "lemma_reading": "くらいん",
+   "pos": [
+    "句"
+   ],
+   "reading": "くらいん",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "倉院の里": {
+   "lemma": "倉院の里",
+   "lemma_reading": "くらいんのさと",
+   "pos": [
+    "句"
+   ],
+   "reading": "くらいんのさと",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "倉院流": {
+   "lemma": "倉院流",
+   "lemma_reading": "くらいんりゅう",
+   "pos": [
+    "句"
+   ],
+   "reading": "くらいんりゅう",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "倉院流霊媒道": {
+   "lemma": "倉院流霊媒道",
+   "lemma_reading": "くらいんりゅうれいばいどう",
+   "pos": [
+    "句"
+   ],
+   "reading": "くらいんりゅうれいばいどう",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "霊媒道": {
+   "lemma": "霊媒道",
+   "lemma_reading": "れいばいどう",
+   "pos": [
+    "句"
+   ],
+   "reading": "れいばいどう",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "倉院のツボ": {
+   "lemma": "倉院のツボ",
+   "lemma_reading": "くらいんのつぼ",
+   "pos": [
+    "句"
+   ],
+   "reading": "くらいんのつぼ",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "霊行道": {
+   "lemma": "霊行道",
+   "lemma_reading": "れいぎょうどう",
+   "pos": [
+    "句"
+   ],
+   "reading": "れいぎょうどう",
+   "works": [
+    "aa3"
+   ]
+  },
+  "霊行道場": {
+   "lemma": "霊行道場",
+   "lemma_reading": "れいぎょうどうじょう",
+   "pos": [
+    "句"
+   ],
+   "reading": "れいぎょうどうじょう",
+   "works": [
+    "aa3"
+   ]
+  },
+  "対面の間": {
+   "lemma": "対面の間",
+   "lemma_reading": "たいめんのま",
+   "pos": [
+    "句"
+   ],
+   "reading": "たいめんのま",
+   "works": [
+    "aa2"
+   ]
+  },
+  "修験者の間": {
+   "lemma": "修験者の間",
+   "lemma_reading": "しゅげんしゃのま",
+   "pos": [
+    "句"
+   ],
+   "reading": "しゅげんしゃのま",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "修験堂": {
+   "lemma": "修験堂",
+   "lemma_reading": "しゅげんどう",
+   "pos": [
+    "句"
+   ],
+   "reading": "しゅげんどう",
+   "works": [
+    "aa3"
+   ]
+  },
+  "修験洞": {
+   "lemma": "修験洞",
+   "lemma_reading": "しゅげんどう",
+   "pos": [
+    "句"
+   ],
+   "reading": "しゅげんどう",
+   "works": [
+    "aa3"
+   ]
+  },
+  "呪詞": {
+   "lemma": "呪詞",
+   "lemma_reading": "じゅし",
+   "pos": [
+    "句"
+   ],
+   "reading": "じゅし",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "七支刀": {
+   "lemma": "七支刀",
+   "lemma_reading": "しちしとう",
+   "pos": [
+    "句"
+   ],
+   "reading": "しちしとう",
+   "works": [
+    "aa3"
+   ]
+  },
+  "退魔のずきん": {
+   "lemma": "退魔のずきん",
+   "lemma_reading": "たいまのずきん",
+   "pos": [
+    "句"
+   ],
+   "reading": "たいまのずきん",
+   "works": [
+    "aa3"
+   ]
+  },
+  "消灯の鐘": {
+   "lemma": "消灯の鐘",
+   "lemma_reading": "しょうとうのかね",
+   "pos": [
+    "句"
+   ],
+   "reading": "しょうとうのかね",
+   "works": [
+    "aa3"
+   ]
+  },
+  "おぼろ橋": {
+   "lemma": "おぼろ橋",
+   "lemma_reading": "おぼろばし",
+   "pos": [
+    "句"
+   ],
+   "reading": "おぼろばし",
+   "works": [
+    "aa3"
+   ]
+  },
+  "おんぼろ橋": {
+   "lemma": "おんぼろ橋",
+   "lemma_reading": "おんぼろばし",
+   "pos": [
+    "句"
+   ],
+   "reading": "おんぼろばし",
+   "works": [
+    "aa3"
+   ]
+  },
+  "吾童川": {
+   "lemma": "吾童川",
+   "lemma_reading": "ごどうがわ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ごどうがわ",
+   "works": [
+    "aa3"
+   ]
+  },
+  "吾童山": {
+   "lemma": "吾童山",
+   "lemma_reading": "ごどうさん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ごどうさん",
+   "works": [
+    "aa3"
+   ]
+  },
+  "葉桜院": {
+   "lemma": "葉桜院",
+   "lemma_reading": "はざくらいん",
+   "pos": [
+    "句"
+   ],
+   "reading": "はざくらいん",
+   "works": [
+    "aa3"
+   ]
+  },
+  "序審法廷": {
+   "lemma": "序審法廷",
+   "lemma_reading": "じょしんほうてい",
+   "pos": [
+    "句"
+   ],
+   "reading": "じょしんほうてい",
+   "works": [
+    "aa1"
+   ]
+  },
+  "DL6号事件": {
+   "lemma": "DL6号事件",
+   "lemma_reading": "でぃーえるろくごうじけん",
+   "pos": [
+    "句"
+   ],
+   "reading": "でぃーえるろくごうじけん",
+   "works": [
+    "aa1",
+    "aa3"
+   ]
+  },
+  "SL9号事件": {
+   "lemma": "SL9号事件",
+   "lemma_reading": "えすえるきゅうごうじけん",
+   "pos": [
+    "句"
+   ],
+   "reading": "えすえるきゅうごうじけん",
+   "works": [
+    "aa1"
+   ]
+  },
+  "検事・オブ・ザ・イヤー": {
+   "lemma": "検事・オブ・ザ・イヤー",
+   "lemma_reading": "けんじ・おぶ・ざ・いやー",
+   "pos": [
+    "句"
+   ],
+   "reading": "けんじ・おぶ・ざ・いやー",
+   "works": [
+    "aa1",
+    "aai1"
+   ]
+  },
+  "警察局": {
+   "lemma": "警察局",
+   "lemma_reading": "けいさつきょく",
+   "pos": [
+    "句"
+   ],
+   "reading": "けいさつきょく",
+   "works": [
+    "aa1",
+    "aai1",
+    "aai2"
+   ]
+  },
+  "大江戸戦士": {
+   "lemma": "大江戸戦士",
+   "lemma_reading": "おおえどせんし",
+   "pos": [
+    "句"
+   ],
+   "reading": "おおえどせんし",
+   "works": [
+    "aa1",
+    "aa2",
+    "aai1",
+    "aai2"
+   ]
+  },
+  "小江戸剣士": {
+   "lemma": "小江戸剣士",
+   "lemma_reading": "こえどけんし",
+   "pos": [
+    "句"
+   ],
+   "reading": "こえどけんし",
+   "works": [
+    "aa1"
+   ]
+  },
+  "トノサマン・丙": {
+   "lemma": "トノサマン・丙",
+   "lemma_reading": "とのさまん・へい",
+   "pos": [
+    "句"
+   ],
+   "reading": "とのさまん・へい",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "アクダイカーン": {
+   "lemma": "アクダイカーン",
+   "lemma_reading": "あくだいかーん",
+   "pos": [
+    "句"
+   ],
+   "reading": "あくだいかーん",
+   "works": [
+    "aa1",
+    "aa2"
+   ]
+  },
+  "エドシティ": {
+   "lemma": "エドシティ",
+   "lemma_reading": "えどしてぃ",
+   "pos": [
+    "句"
+   ],
+   "reading": "えどしてぃ",
+   "works": [
+    "aa1",
+    "aa2"
+   ]
+  },
+  "ネオ・エドシティ": {
+   "lemma": "ネオ・エドシティ",
+   "lemma_reading": "ねお・えどしてぃ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ねお・えどしてぃ",
+   "works": [
+    "aa1",
+    "aa2"
+   ]
+  },
+  "ネオ・フジヤマ": {
+   "lemma": "ネオ・フジヤマ",
+   "lemma_reading": "ねお・ふじやま",
+   "pos": [
+    "句"
+   ],
+   "reading": "ねお・ふじやま",
+   "works": [
+    "aa1",
+    "aa2"
+   ]
+  },
+  "トノサマン・スピアー": {
+   "lemma": "トノサマン・スピアー",
+   "lemma_reading": "とのさまん・すぴあー",
+   "pos": [
+    "句"
+   ],
+   "reading": "とのさまん・すぴあー",
+   "works": [
+    "aa1",
+    "aai1"
+   ]
+  },
+  "トノサマンジュウ": {
+   "lemma": "トノサマンジュウ",
+   "lemma_reading": "とのさまんじゅう",
+   "pos": [
+    "句"
+   ],
+   "reading": "とのさまんじゅう",
+   "works": [
+    "aa1"
+   ]
+  },
+  "サルマゲどん": {
+   "lemma": "サルマゲどん",
+   "lemma_reading": "さるまげどん",
+   "pos": [
+    "句"
+   ],
+   "reading": "さるまげどん",
+   "works": [
+    "aa1"
+   ]
+  },
+  "忍者ナンジャ": {
+   "lemma": "忍者ナンジャ",
+   "lemma_reading": "にんじゃなんじゃ",
+   "pos": [
+    "句"
+   ],
+   "reading": "にんじゃなんじゃ",
+   "works": [
+    "aa2",
+    "aai1",
+    "aai2"
+   ]
+  },
+  "英都撮影所": {
+   "lemma": "英都撮影所",
+   "lemma_reading": "えいとさつえいしょ",
+   "pos": [
+    "句"
+   ],
+   "reading": "えいとさつえいしょ",
+   "works": [
+    "aa1",
+    "aa2",
+    "aai1",
+    "aai2"
+   ]
+  },
+  "ヒョッシー": {
+   "lemma": "ヒョッシー",
+   "lemma_reading": "ひょっしー",
+   "pos": [
+    "句"
+   ],
+   "reading": "ひょっしー",
+   "works": [
+    "aa1",
+    "aai2"
+   ]
+  },
+  "ベントーランド": {
+   "lemma": "ベントーランド",
+   "lemma_reading": "べんとーらんど",
+   "pos": [
+    "句"
+   ],
+   "reading": "べんとーらんど",
+   "works": [
+    "aa1",
+    "aai1"
+   ]
+  },
+  "コナカルチャー": {
+   "lemma": "コナカルチャー",
+   "lemma_reading": "こなかるちゃー",
+   "pos": [
+    "句"
+   ],
+   "reading": "こなかるちゃー",
+   "works": [
+    "aa1"
+   ]
+  },
+  "カリヨーゼ": {
+   "lemma": "カリヨーゼ",
+   "lemma_reading": "かりよーぜ",
+   "pos": [
+    "句"
+   ],
+   "reading": "かりよーぜ",
+   "works": [
+    "aa3",
+    "aai1"
+   ]
+  },
+  "シカバネ組": {
+   "lemma": "シカバネ組",
+   "lemma_reading": "しかばねぐみ",
+   "pos": [
+    "句"
+   ],
+   "reading": "しかばねぐみ",
+   "works": [
+    "aa3"
+   ]
+  },
+  "鹿羽組": {
+   "lemma": "鹿羽組",
+   "lemma_reading": "しかばねぐみ",
+   "pos": [
+    "句"
+   ],
+   "reading": "しかばねぐみ",
+   "works": [
+    "aa3"
+   ]
+  },
+  "吐麗美庵": {
+   "lemma": "吐麗美庵",
+   "lemma_reading": "とれびあん",
+   "pos": [
+    "句"
+   ],
+   "reading": "とれびあん",
+   "works": [
+    "aa3"
+   ]
+  },
+  "バグダス": {
+   "lemma": "バグダス",
+   "lemma_reading": "ばぐだす",
+   "pos": [
+    "句"
+   ],
+   "reading": "ばぐだす",
+   "works": [
+    "aa3",
+    "aai2"
+   ]
+  },
+  "カゼゴロシ・Z": {
+   "lemma": "カゼゴロシ・Z",
+   "lemma_reading": "かぜごろし・ぜっと",
+   "pos": [
+    "句"
+   ],
+   "reading": "かぜごろし・ぜっと",
+   "works": [
+    "aa3"
+   ]
+  },
+  "スノージドーシャ": {
+   "lemma": "スノージドーシャ",
+   "lemma_reading": "すのーじどーしゃ",
+   "pos": [
+    "句"
+   ],
+   "reading": "すのーじどーしゃ",
+   "works": [
+    "aa3"
+   ]
+  },
+  "極楽庵": {
+   "lemma": "極楽庵",
+   "lemma_reading": "ごくらくあん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ごくらくあん",
+   "works": [
+    "aa3"
+   ]
+  },
+  "高菱屋": {
+   "lemma": "高菱屋",
+   "lemma_reading": "たかびしや",
+   "pos": [
+    "句"
+   ],
+   "reading": "たかびしや",
+   "works": [
+    "aa3"
+   ]
+  },
+  "ホテル・バンドー": {
+   "lemma": "ホテル・バンドー",
+   "lemma_reading": "ほてる・ばんどー",
+   "pos": [
+    "句"
+   ],
+   "reading": "ほてる・ばんどー",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "長者ラジオ": {
+   "lemma": "長者ラジオ",
+   "lemma_reading": "ちょうじゃらじお",
+   "pos": [
+    "句"
+   ],
+   "reading": "ちょうじゃらじお",
+   "works": [
+    "aa3"
+   ]
+  },
+  "エマノンの涙": {
+   "lemma": "エマノンの涙",
+   "lemma_reading": "えまのんのなみだ",
+   "pos": [
+    "句"
+   ],
+   "reading": "えまのんのなみだ",
+   "works": [
+    "aa3"
+   ]
+  },
+  "仮面マスク": {
+   "lemma": "仮面マスク",
+   "lemma_reading": "かめんますく",
+   "pos": [
+    "句"
+   ],
+   "reading": "かめんますく",
+   "works": [
+    "aa3"
+   ]
+  },
+  "クリーニング・ボンバー": {
+   "lemma": "クリーニング・ボンバー",
+   "lemma_reading": "くりーにんぐ・ぼんばー",
+   "pos": [
+    "句"
+   ],
+   "reading": "くりーにんぐ・ぼんばー",
+   "works": [
+    "aa3"
+   ]
+  },
+  "堀田クリニック": {
+   "lemma": "堀田クリニック",
+   "lemma_reading": "ほったくりにっく",
+   "pos": [
+    "句"
+   ],
+   "reading": "ほったくりにっく",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "霧崎外科医院": {
+   "lemma": "霧崎外科医院",
+   "lemma_reading": "きりさきげかいいん",
+   "pos": [
+    "句"
+   ],
+   "reading": "きりさきげかいいん",
+   "works": [
+    "aa2"
+   ]
+  },
+  "タチミ・サーカス": {
+   "lemma": "タチミ・サーカス",
+   "lemma_reading": "たちみ・さーかす",
+   "pos": [
+    "句"
+   ],
+   "reading": "たちみ・さーかす",
+   "works": [
+    "aa2",
+    "aai2"
+   ]
+  },
+  "虎狼死家": {
+   "lemma": "虎狼死家",
+   "lemma_reading": "ころしや",
+   "pos": [
+    "句"
+   ],
+   "reading": "ころしや",
+   "works": [
+    "aa2"
+   ]
+  },
+  "勇盟大学": {
+   "lemma": "勇盟大学",
+   "lemma_reading": "ゆうめいだいがく",
+   "pos": [
+    "句"
+   ],
+   "reading": "ゆうめいだいがく",
+   "works": [
+    "aa3"
+   ]
+  },
+  "KB警備": {
+   "lemma": "KB警備",
+   "lemma_reading": "けーびーけいび",
+   "pos": [
+    "句"
+   ],
+   "reading": "けーびーけいび",
+   "works": [
+    "aa3"
+   ]
+  },
+  "ゴドー・ブレンド": {
+   "lemma": "ゴドー・ブレンド",
+   "lemma_reading": "ごどー・ぶれんど",
+   "pos": [
+    "句"
+   ],
+   "reading": "ごどー・ぶれんど",
+   "works": [
+    "aa3"
+   ]
+  },
+  "メチャロン": {
+   "lemma": "メチャロン",
+   "lemma_reading": "めちゃろん",
+   "pos": [
+    "句"
+   ],
+   "reading": "めちゃろん",
+   "works": [
+    "aa2"
+   ]
+  },
+  "メチャリマエ": {
+   "lemma": "メチャリマエ",
+   "lemma_reading": "めちゃりまえ",
+   "pos": [
+    "句"
+   ],
+   "reading": "めちゃりまえ",
+   "works": [
+    "aa2"
+   ]
+  },
+  "ズヴァリ": {
+   "lemma": "ズヴァリ",
+   "lemma_reading": "ずゔぁり",
+   "pos": [
+    "句"
+   ],
+   "reading": "ずゔぁり",
+   "works": [
+    "aa3"
+   ]
+  },
+  "ノミトール": {
+   "lemma": "ノミトール",
+   "lemma_reading": "のみとーる",
+   "pos": [
+    "句"
+   ],
+   "reading": "のみとーる",
+   "works": [
+    "aa1"
+   ]
+  },
+  "お!カルト": {
+   "lemma": "お!カルト",
+   "lemma_reading": "おかると",
+   "pos": [
+    "句"
+   ],
+   "reading": "おかると",
+   "works": [
+    "aa3"
+   ]
+  },
+  "霊媒おけさ": {
+   "lemma": "霊媒おけさ",
+   "lemma_reading": "れいばいおけさ",
+   "pos": [
+    "句"
+   ],
+   "reading": "れいばいおけさ",
+   "works": [
+    "aa3"
+   ]
+  },
+  "倉院音頭": {
+   "lemma": "倉院音頭",
+   "lemma_reading": "くらいんおんど",
+   "pos": [
+    "句"
+   ],
+   "reading": "くらいんおんど",
+   "works": [
+    "aa3"
+   ]
+  },
+  "ハニイ": {
+   "lemma": "ハニイ",
+   "lemma_reading": "はにい",
+   "pos": [
+    "句"
+   ],
+   "reading": "はにい",
+   "works": [
+    "aa2"
+   ]
+  },
+  "ギャラクティカ": {
+   "lemma": "ギャラクティカ",
+   "lemma_reading": "ぎゃらくてぃか",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぎゃらくてぃか",
+   "works": [
+    "aa2"
+   ]
+  },
+  "オートロ": {
+   "lemma": "オートロ",
+   "lemma_reading": "おーとろ",
+   "pos": [
+    "句"
+   ],
+   "reading": "おーとろ",
+   "works": [
+    "aa2"
+   ]
+  },
+  "ミリカ": {
+   "lemma": "ミリカ",
+   "lemma_reading": "みりか",
+   "pos": [
+    "句"
+   ],
+   "reading": "みりか",
+   "works": [
+    "aa2"
+   ]
+  },
+  "マコクン": {
+   "lemma": "マコクン",
+   "lemma_reading": "まこくん",
+   "pos": [
+    "句"
+   ],
+   "reading": "まこくん",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "ゼニトラ": {
+   "lemma": "ゼニトラ",
+   "lemma_reading": "ぜにとら",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぜにとら",
+   "works": [
+    "aa3"
+   ]
+  },
+  "ユーサク": {
+   "lemma": "ユーサク",
+   "lemma_reading": "ゆーさく",
+   "pos": [
+    "句"
+   ],
+   "reading": "ゆーさく",
+   "works": [
+    "aa3"
+   ]
+  },
+  "アイガ": {
+   "lemma": "アイガ",
+   "lemma_reading": "あいが",
+   "pos": [
+    "句"
+   ],
+   "reading": "あいが",
+   "works": [
+    "aa3"
+   ]
+  },
+  "リューイチ": {
+   "lemma": "リューイチ",
+   "lemma_reading": "りゅーいち",
+   "pos": [
+    "句"
+   ],
+   "reading": "りゅーいち",
+   "works": [
+    "aa3"
+   ]
+  },
+  "チヒロ": {
+   "lemma": "チヒロ",
+   "lemma_reading": "ちひろ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ちひろ",
+   "works": [
+    "aa1",
+    "aa3"
+   ]
+  },
+  "キリオ": {
+   "lemma": "キリオ",
+   "lemma_reading": "きりお",
+   "pos": [
+    "句"
+   ],
+   "reading": "きりお",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "ブスジマ": {
+   "lemma": "ブスジマ",
+   "lemma_reading": "ぶすじま",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぶすじま",
+   "works": [
+    "aa3"
+   ]
+  },
+  "ナルホドー": {
+   "lemma": "ナルホドー",
+   "lemma_reading": "なるほどー",
+   "pos": [
+    "句"
+   ],
+   "reading": "なるほどー",
+   "works": [
+    "aa2",
+    "aa3",
+    "aa1"
+   ]
+  },
+  "西鳳公司": {
+   "lemma": "西鳳公司",
+   "lemma_reading": "せいほうこうし",
+   "pos": [
+    "句"
+   ],
+   "reading": "せいほうこうし",
+   "works": [
+    "aai1"
+   ]
+  },
+  "アリフ・レッド": {
+   "lemma": "アリフ・レッド",
+   "lemma_reading": "ありふ・れっど",
+   "pos": [
+    "句"
+   ],
+   "reading": "ありふ・れっど",
+   "works": [
+    "aai1",
+    "aai2"
+   ]
+  },
+  "アリフ・レッド像": {
+   "lemma": "アリフ・レッド像",
+   "lemma_reading": "ありふ・れっどぞう",
+   "pos": [
+    "句"
+   ],
+   "reading": "ありふ・れっどぞう",
+   "works": [
+    "aai1",
+    "aai2"
+   ]
+  },
+  "狼家": {
+   "lemma": "狼家",
+   "lemma_reading": "ろうけ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ろうけ",
+   "works": [
+    "aai1",
+    "aai2"
+   ]
+  },
+  "白晶油": {
+   "lemma": "白晶油",
+   "lemma_reading": "しろしょうゆ",
+   "pos": [
+    "句"
+   ],
+   "reading": "しろしょうゆ",
+   "works": [
+    "aai1"
+   ]
+  },
+  "永世中立劇場": {
+   "lemma": "永世中立劇場",
+   "lemma_reading": "えいせいちゅうりつげきじょう",
+   "pos": [
+    "句"
+   ],
+   "reading": "えいせいちゅうりつげきじょう",
+   "works": [
+    "aai1"
+   ]
+  },
+  "ゴーユーエアライン": {
+   "lemma": "ゴーユーエアライン",
+   "lemma_reading": "ごーゆーえあらいん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ごーゆーえあらいん",
+   "works": [
+    "aai1"
+   ]
+  },
+  "ゴーユーくん": {
+   "lemma": "ゴーユーくん",
+   "lemma_reading": "ごーゆーくん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ごーゆーくん",
+   "works": [
+    "aai1"
+   ]
+  },
+  "トノサマンショー": {
+   "lemma": "トノサマンショー",
+   "lemma_reading": "とのさまんしょー",
+   "pos": [
+    "句"
+   ],
+   "reading": "とのさまんしょー",
+   "works": [
+    "aai1"
+   ]
+  },
+  "トノサマン・ソード": {
+   "lemma": "トノサマン・ソード",
+   "lemma_reading": "とのさまん・そーど",
+   "pos": [
+    "句"
+   ],
+   "reading": "とのさまん・そーど",
+   "works": [
+    "aai1"
+   ]
+  },
+  "ナンジャショー": {
+   "lemma": "ナンジャショー",
+   "lemma_reading": "なんじゃしょー",
+   "pos": [
+    "句"
+   ],
+   "reading": "なんじゃしょー",
+   "works": [
+    "aai1"
+   ]
+  },
+  "ニセヤタガラス": {
+   "lemma": "ニセヤタガラス",
+   "lemma_reading": "にせやたがらす",
+   "pos": [
+    "句"
+   ],
+   "reading": "にせやたがらす",
+   "works": [
+    "aai1"
+   ]
+  },
+  "統合国": {
+   "lemma": "統合国",
+   "lemma_reading": "とうごうこく",
+   "pos": [
+    "句"
+   ],
+   "reading": "とうごうこく",
+   "works": [
+    "aai1"
+   ]
+  },
+  "逮捕学": {
+   "lemma": "逮捕学",
+   "lemma_reading": "たいほがく",
+   "pos": [
+    "句"
+   ],
+   "reading": "たいほがく",
+   "works": [
+    "aai1"
+   ]
+  },
+  "大根斬り": {
+   "lemma": "大根斬り",
+   "lemma_reading": "だいこんぎり",
+   "pos": [
+    "句"
+   ],
+   "reading": "だいこんぎり",
+   "works": [
+    "aai1"
+   ]
+  },
+  "大江戸亭主": {
+   "lemma": "大江戸亭主",
+   "lemma_reading": "おおえどていしゅ",
+   "pos": [
+    "句"
+   ],
+   "reading": "おおえどていしゅ",
+   "works": [
+    "aai1"
+   ]
+  },
+  "ダイカイ王": {
+   "lemma": "ダイカイ王",
+   "lemma_reading": "だいかいおう",
+   "pos": [
+    "句"
+   ],
+   "reading": "だいかいおう",
+   "works": [
+    "aai1"
+   ]
+  },
+  "ババルナイフ": {
+   "lemma": "ババルナイフ",
+   "lemma_reading": "ばばるないふ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ばばるないふ",
+   "works": [
+    "aai1"
+   ]
+  },
+  "スカイマガジン": {
+   "lemma": "スカイマガジン",
+   "lemma_reading": "すかいまがじん",
+   "pos": [
+    "句"
+   ],
+   "reading": "すかいまがじん",
+   "works": [
+    "aai1"
+   ]
+  },
+  "抜け忍ララバイ": {
+   "lemma": "抜け忍ララバイ",
+   "lemma_reading": "ぬけにんららばい",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぬけにんららばい",
+   "works": [
+    "aai1"
+   ]
+  },
+  "ボルモス": {
+   "lemma": "ボルモス",
+   "lemma_reading": "ぼるもす",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぼるもす",
+   "works": [
+    "aai2"
+   ]
+  },
+  "大怪獣ボルモス": {
+   "lemma": "大怪獣ボルモス",
+   "lemma_reading": "だいかいじゅうぼるもす",
+   "pos": [
+    "句"
+   ],
+   "reading": "だいかいじゅうぼるもす",
+   "works": [
+    "aai2"
+   ]
+  },
+  "ビッグタワー": {
+   "lemma": "ビッグタワー",
+   "lemma_reading": "びっぐたわー",
+   "pos": [
+    "句"
+   ],
+   "reading": "びっぐたわー",
+   "works": [
+    "aai2"
+   ]
+  },
+  "ヨクアリウム": {
+   "lemma": "ヨクアリウム",
+   "lemma_reading": "よくありうむ",
+   "pos": [
+    "句"
+   ],
+   "reading": "よくありうむ",
+   "works": [
+    "aai2"
+   ]
+  },
+  "トドメサスン": {
+   "lemma": "トドメサスン",
+   "lemma_reading": "とどめさすん",
+   "pos": [
+    "句"
+   ],
+   "reading": "とどめさすん",
+   "works": [
+    "aai2"
+   ]
+  },
+  "検事審査会": {
+   "lemma": "検事審査会",
+   "lemma_reading": "けんじしんさかい",
+   "pos": [
+    "句"
+   ],
+   "reading": "けんじしんさかい",
+   "works": [
+    "aai2"
+   ]
+  },
+  "調達屋": {
+   "lemma": "調達屋",
+   "lemma_reading": "ちょうたつや",
+   "pos": [
+    "句"
+   ],
+   "reading": "ちょうたつや",
+   "works": [
+    "aai2"
+   ]
+  },
+  "ＳＳ－５号事件": {
+   "lemma": "ＳＳ－５号事件",
+   "lemma_reading": "えすえすごごうじけん",
+   "pos": [
+    "句"
+   ],
+   "reading": "えすえすごごうじけん",
+   "works": [
+    "aai2"
+   ]
+  },
+  "ＩＳ－７号事件": {
+   "lemma": "ＩＳ－７号事件",
+   "lemma_reading": "あいえすななごうじけん",
+   "pos": [
+    "句"
+   ],
+   "reading": "あいえすななごうじけん",
+   "works": [
+    "aai2"
+   ]
+  },
+  "シシユリ": {
+   "lemma": "シシユリ",
+   "lemma_reading": "ししゆり",
+   "pos": [
+    "句"
+   ],
+   "reading": "ししゆり",
+   "works": [
+    "aai2"
+   ]
+  },
+  "星座美術館": {
+   "lemma": "星座美術館",
+   "lemma_reading": "せいざびじゅつかん",
+   "pos": [
+    "句"
+   ],
+   "reading": "せいざびじゅつかん",
+   "works": [
+    "aai2"
+   ]
+  },
+  "スヤミン": {
+   "lemma": "スヤミン",
+   "lemma_reading": "すやみん",
+   "pos": [
+    "句"
+   ],
+   "reading": "すやみん",
+   "works": [
+    "aai2"
+   ]
+  },
+  "スヤミン３Ｚ": {
+   "lemma": "スヤミン３Ｚ",
+   "lemma_reading": "すやみんすりーぜっと",
+   "pos": [
+    "句"
+   ],
+   "reading": "すやみんすりーぜっと",
+   "works": [
+    "aai2"
+   ]
+  },
+  "劇薬コロリ": {
+   "lemma": "劇薬コロリ",
+   "lemma_reading": "げきやくころり",
+   "pos": [
+    "句"
+   ],
+   "reading": "げきやくころり",
+   "works": [
+    "aai2"
+   ]
+  },
+  "劇薬コロリＸ": {
+   "lemma": "劇薬コロリＸ",
+   "lemma_reading": "げきやくころりえっくす",
+   "pos": [
+    "句"
+   ],
+   "reading": "げきやくころりえっくす",
+   "works": [
+    "aai2"
+   ]
+  },
+  "ぶんせきくん": {
+   "lemma": "ぶんせきくん",
+   "lemma_reading": "ぶんせきくん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぶんせきくん",
+   "works": [
+    "aai2"
+   ]
+  },
+  "ダンスイーツ": {
+   "lemma": "ダンスイーツ",
+   "lemma_reading": "だんすいーつ",
+   "pos": [
+    "句"
+   ],
+   "reading": "だんすいーつ",
+   "works": [
+    "aai2"
+   ]
+  },
+  "冬の宮殿": {
+   "lemma": "冬の宮殿",
+   "lemma_reading": "ふゆのきゅうでん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ふゆのきゅうでん",
+   "works": [
+    "aai2"
+   ]
+  },
+  "ひのまるコロシアム": {
+   "lemma": "ひのまるコロシアム",
+   "lemma_reading": "ひのまるころしあむ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ひのまるころしあむ",
+   "works": [
+    "aai2"
+   ]
+  },
+  "狩魔流": {
+   "lemma": "狩魔流",
+   "lemma_reading": "かるまりゅう",
+   "pos": [
+    "句"
+   ],
+   "reading": "かるまりゅう",
+   "works": [
+    "aai1",
+    "aai2"
+   ]
+  },
+  "菓子道": {
+   "lemma": "菓子道",
+   "lemma_reading": "かしどう",
+   "pos": [
+    "句"
+   ],
+   "reading": "かしどう",
+   "works": [
+    "aai2"
+   ]
+  },
+  "クマクラ": {
+   "lemma": "クマクラ",
+   "lemma_reading": "くまくら",
+   "pos": [
+    "句"
+   ],
+   "reading": "くまくら",
+   "works": [
+    "aai2"
+   ]
+  },
+  "カゼゴロシ": {
+   "lemma": "カゼゴロシ",
+   "lemma_reading": "かぜごろし",
+   "pos": [
+    "句"
+   ],
+   "reading": "かぜごろし",
+   "works": [
+    "aai2"
+   ]
+  },
+  "カゼゴロシ・Ｘ": {
+   "lemma": "カゼゴロシ・Ｘ",
+   "lemma_reading": "かぜごろし・えっくす",
+   "pos": [
+    "句"
+   ],
+   "reading": "かぜごろし・えっくす",
+   "works": [
+    "aai2"
+   ]
+  },
+  "青影事件": {
+   "lemma": "青影事件",
+   "lemma_reading": "あおかげじけん",
+   "pos": [
+    "句"
+   ],
+   "reading": "あおかげじけん",
+   "works": [
+    "aa1"
+   ]
+  },
+  "ひょうたん湖": {
+   "lemma": "ひょうたん湖",
+   "lemma_reading": "ひょうたんこ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ひょうたんこ",
+   "works": [
+    "aa1",
+    "aai1",
+    "aai2"
+   ]
+  },
+  "長寿庵": {
+   "lemma": "長寿庵",
+   "lemma_reading": "ちょうじゅあん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ちょうじゅあん",
+   "works": [
+    "aa1"
+   ]
+  },
+  "サルマゲくん": {
+   "lemma": "サルマゲくん",
+   "lemma_reading": "さるまげくん",
+   "pos": [
+    "句"
+   ],
+   "reading": "さるまげくん",
+   "works": [
+    "aa1",
+    "aai1",
+    "aai2"
+   ]
+  },
+  "ちょんまげブギ": {
+   "lemma": "ちょんまげブギ",
+   "lemma_reading": "ちょんまげぶぎ",
+   "pos": [
+    "句"
+   ],
+   "reading": "ちょんまげぶぎ",
+   "works": [
+    "aa1"
+   ]
+  },
+  "武士節": {
+   "lemma": "武士節",
+   "lemma_reading": "ぶしぶし",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぶしぶし",
+   "works": [
+    "aa1"
+   ]
+  },
+  "ゴシップランド": {
+   "lemma": "ゴシップランド",
+   "lemma_reading": "ごしっぷらんど",
+   "pos": [
+    "句"
+   ],
+   "reading": "ごしっぷらんど",
+   "works": [
+    "aa2"
+   ]
+  },
+  "ヒーロー・オブ・ヒーロー": {
+   "lemma": "ヒーロー・オブ・ヒーロー",
+   "lemma_reading": "ひーろー・おぶ・ひーろー",
+   "pos": [
+    "句"
+   ],
+   "reading": "ひーろー・おぶ・ひーろー",
+   "works": [
+    "aa2"
+   ]
+  },
+  "キャプテン・サイパン": {
+   "lemma": "キャプテン・サイパン",
+   "lemma_reading": "きゃぷてん・さいぱん",
+   "pos": [
+    "句"
+   ],
+   "reading": "きゃぷてん・さいぱん",
+   "works": [
+    "aa2",
+    "aai2"
+   ]
+  },
+  "勾玉": {
+   "lemma": "勾玉",
+   "lemma_reading": "まがたま",
+   "pos": [
+    "句"
+   ],
+   "reading": "まがたま",
+   "works": [
+    "aa2",
+    "aa3"
+   ]
+  },
+  "奥の院": {
+   "lemma": "奥の院",
+   "lemma_reading": "おくのいん",
+   "pos": [
+    "句"
+   ],
+   "reading": "おくのいん",
+   "works": [
+    "aa3"
+   ]
+  },
+  "ボンゴラの宝冠": {
+   "lemma": "ボンゴラの宝冠",
+   "lemma_reading": "ぼんごらのほうかん",
+   "pos": [
+    "句"
+   ],
+   "reading": "ぼんごらのほうかん",
+   "works": [
+    "aa3"
+   ]
+  },
+  "マヨイ節": {
+   "lemma": "マヨイ節",
+   "lemma_reading": "まよいぶし",
+   "pos": [
+    "句"
+   ],
+   "reading": "まよいぶし",
+   "works": [
+    "aa3"
+   ]
+  },
+  "タイホちゃん": {
+   "lemma": "タイホちゃん",
+   "lemma_reading": "たいほちゃん",
+   "pos": [
+    "句"
+   ],
+   "reading": "たいほちゃん",
+   "works": [
+    "aa3",
+    "aai1"
+   ]
+  },
+  "ヤタガラスのカギ": {
+   "lemma": "ヤタガラスのカギ",
+   "lemma_reading": "やたがらすのかぎ",
+   "pos": [
+    "句"
+   ],
+   "reading": "やたがらすのかぎ",
+   "works": [
+    "aai1"
+   ]
+  },
+  "トノサマン・さみだれ突き": {
+   "lemma": "トノサマン・さみだれ突き",
+   "lemma_reading": "とのさまん・さみだれづき",
+   "pos": [
+    "句"
+   ],
+   "reading": "とのさまん・さみだれづき",
+   "works": [
+    "aai1"
+   ]
+  },
+  "トノサマニア": {
+   "lemma": "トノサマニア",
+   "lemma_reading": "とのさまにあ",
+   "pos": [
+    "句"
+   ],
+   "reading": "とのさまにあ",
+   "works": [
+    "aai1"
+   ]
+  },
+  "愛と雪国のサンバ": {
+   "lemma": "愛と雪国のサンバ",
+   "lemma_reading": "あいとゆきぐにのさんば",
+   "pos": [
+    "句"
+   ],
+   "reading": "あいとゆきぐにのさんば",
+   "works": [
+    "aai1"
+   ]
+  },
+  "トノサマンバルーン": {
+   "lemma": "トノサマンバルーン",
+   "lemma_reading": "とのさまんばるーん",
+   "pos": [
+    "句"
+   ],
+   "reading": "とのさまんばるーん",
+   "works": [
+    "aai2"
+   ]
+  },
+  "究極のレシピ": {
+   "lemma": "究極のレシピ",
+   "lemma_reading": "きゅうきょくのれしぴ",
+   "pos": [
+    "句"
+   ],
+   "reading": "きゅうきょくのれしぴ",
+   "works": [
+    "aai2"
+   ]
+  },
+  "虹色光源装置": {
+   "lemma": "虹色光源装置",
+   "lemma_reading": "にじいろこうげんそうち",
+   "pos": [
+    "句"
+   ],
+   "reading": "にじいろこうげんそうち",
+   "works": [
+    "aai2"
+   ]
+  },
+  "ちぎれぐも": {
+   "lemma": "ちぎれぐも",
+   "lemma_reading": "ちぎれぐも",
+   "pos": [
+    "句"
+   ],
+   "reading": "ちぎれぐも",
+   "works": [
+    "aai2"
+   ]
+  }
+ },
+ "surface_overrides": {
+  "ダイカイ像": {
+   "lemma": "ダイカイ像",
+   "reading": "だいかいぞう",
+   "pos_ko": "고유명사 · 세계관",
+   "meanings_ko": [
+    "다이카이 상"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "먼 옛 나라의 건국자가 가지고 있었다는 국보 조각상. 알레바스트와 바발이 서로 자기 것이 진품이라고 주장한다."
+  },
+  "ババルインク": {
+   "lemma": "ババルインク",
+   "reading": "ばばるいんく",
+   "pos_ko": "고유명사 · 세계관",
+   "meanings_ko": [
+    "바발 잉크"
+   ],
+   "source": "worldview",
+   "works": [
+    "aai1"
+   ],
+   "about_ko": "바발 공화국의 특산품인 잉크. 바발에서 나는 기름 白晶油로 만든다."
+  }
+ }
+}

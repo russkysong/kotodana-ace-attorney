@@ -1,0 +1,2616 @@
+{
+ "aai1": [
+  {
+   "surface": "御剣怜侍",
+   "reading": "みつるぎれいじ"
+  },
+  {
+   "surface": "御剣　怜侍",
+   "reading": "みつるぎれいじ"
+  },
+  {
+   "surface": "御剣 怜侍",
+   "reading": "みつるぎれいじ"
+  },
+  {
+   "surface": "御剣",
+   "reading": "みつるぎ"
+  },
+  {
+   "surface": "怜侍",
+   "reading": "れいじ"
+  },
+  {
+   "surface": "ミツルギ",
+   "reading": "みつるぎ"
+  },
+  {
+   "surface": "御剣信",
+   "reading": "みつるぎしん"
+  },
+  {
+   "surface": "御剣　信",
+   "reading": "みつるぎしん"
+  },
+  {
+   "surface": "御剣 信",
+   "reading": "みつるぎしん"
+  },
+  {
+   "surface": "一条美雲",
+   "reading": "いちじょうみくも"
+  },
+  {
+   "surface": "一条　美雲",
+   "reading": "いちじょうみくも"
+  },
+  {
+   "surface": "一条 美雲",
+   "reading": "いちじょうみくも"
+  },
+  {
+   "surface": "一条",
+   "reading": "いちじょう"
+  },
+  {
+   "surface": "美雲",
+   "reading": "みくも"
+  },
+  {
+   "surface": "ミクモ",
+   "reading": "みくも"
+  },
+  {
+   "surface": "一条九郎",
+   "reading": "いちじょうくろう"
+  },
+  {
+   "surface": "一条　九郎",
+   "reading": "いちじょうくろう"
+  },
+  {
+   "surface": "一条 九郎",
+   "reading": "いちじょうくろう"
+  },
+  {
+   "surface": "糸鋸圭介",
+   "reading": "いとのこぎりけいすけ"
+  },
+  {
+   "surface": "糸鋸　圭介",
+   "reading": "いとのこぎりけいすけ"
+  },
+  {
+   "surface": "糸鋸 圭介",
+   "reading": "いとのこぎりけいすけ"
+  },
+  {
+   "surface": "糸鋸",
+   "reading": "いとのこぎり"
+  },
+  {
+   "surface": "圭介",
+   "reading": "けいすけ"
+  },
+  {
+   "surface": "イトノコギリ",
+   "reading": "いとのこぎり"
+  },
+  {
+   "surface": "イトノコ",
+   "reading": "いとのこ"
+  },
+  {
+   "surface": "狩魔冥",
+   "reading": "かるまめい"
+  },
+  {
+   "surface": "狩魔　冥",
+   "reading": "かるまめい"
+  },
+  {
+   "surface": "狩魔 冥",
+   "reading": "かるまめい"
+  },
+  {
+   "surface": "狩魔",
+   "reading": "かるま"
+  },
+  {
+   "surface": "狩魔豪",
+   "reading": "かるまごう"
+  },
+  {
+   "surface": "狩魔　豪",
+   "reading": "かるまごう"
+  },
+  {
+   "surface": "狩魔 豪",
+   "reading": "かるまごう"
+  },
+  {
+   "surface": "矢張政志",
+   "reading": "やはりまさし"
+  },
+  {
+   "surface": "矢張　政志",
+   "reading": "やはりまさし"
+  },
+  {
+   "surface": "矢張 政志",
+   "reading": "やはりまさし"
+  },
+  {
+   "surface": "矢張",
+   "reading": "やはり"
+  },
+  {
+   "surface": "政志",
+   "reading": "まさし"
+  },
+  {
+   "surface": "宝月茜",
+   "reading": "ほうづきあかね"
+  },
+  {
+   "surface": "宝月　茜",
+   "reading": "ほうづきあかね"
+  },
+  {
+   "surface": "宝月 茜",
+   "reading": "ほうづきあかね"
+  },
+  {
+   "surface": "宝月",
+   "reading": "ほうづき"
+  },
+  {
+   "surface": "宝月巴",
+   "reading": "ほうづきともえ"
+  },
+  {
+   "surface": "宝月　巴",
+   "reading": "ほうづきともえ"
+  },
+  {
+   "surface": "宝月 巴",
+   "reading": "ほうづきともえ"
+  },
+  {
+   "surface": "亜内武文",
+   "reading": "あうちたけふみ"
+  },
+  {
+   "surface": "亜内　武文",
+   "reading": "あうちたけふみ"
+  },
+  {
+   "surface": "亜内 武文",
+   "reading": "あうちたけふみ"
+  },
+  {
+   "surface": "亜内",
+   "reading": "あうち"
+  },
+  {
+   "surface": "大場カオル",
+   "reading": "おおばかおる"
+  },
+  {
+   "surface": "大場　カオル",
+   "reading": "おおばかおる"
+  },
+  {
+   "surface": "大場 カオル",
+   "reading": "おおばかおる"
+  },
+  {
+   "surface": "大場",
+   "reading": "おおば"
+  },
+  {
+   "surface": "オバチャン",
+   "reading": "おばちゃん"
+  },
+  {
+   "surface": "サイバンチョ",
+   "reading": "さいばんちょ"
+  },
+  {
+   "surface": "成歩堂龍一",
+   "reading": "なるほどうりゅういち"
+  },
+  {
+   "surface": "成歩堂　龍一",
+   "reading": "なるほどうりゅういち"
+  },
+  {
+   "surface": "成歩堂 龍一",
+   "reading": "なるほどうりゅういち"
+  },
+  {
+   "surface": "成歩堂",
+   "reading": "なるほどう"
+  },
+  {
+   "surface": "ナルホド",
+   "reading": "なるほど"
+  },
+  {
+   "surface": "優木誠人",
+   "reading": "ゆうきまこと"
+  },
+  {
+   "surface": "優木　誠人",
+   "reading": "ゆうきまこと"
+  },
+  {
+   "surface": "優木 誠人",
+   "reading": "ゆうきまこと"
+  },
+  {
+   "surface": "優木",
+   "reading": "ゆうき"
+  },
+  {
+   "surface": "誠人",
+   "reading": "まこと"
+  },
+  {
+   "surface": "仲間戸真治",
+   "reading": "なかまどしんじ"
+  },
+  {
+   "surface": "仲間戸　真治",
+   "reading": "なかまどしんじ"
+  },
+  {
+   "surface": "仲間戸 真治",
+   "reading": "なかまどしんじ"
+  },
+  {
+   "surface": "仲間戸",
+   "reading": "なかまど"
+  },
+  {
+   "surface": "須々木マコ",
+   "reading": "すずきまこ"
+  },
+  {
+   "surface": "須々木　マコ",
+   "reading": "すずきまこ"
+  },
+  {
+   "surface": "須々木 マコ",
+   "reading": "すずきまこ"
+  },
+  {
+   "surface": "須々木",
+   "reading": "すずき"
+  },
+  {
+   "surface": "スズキ",
+   "reading": "すずき"
+  },
+  {
+   "surface": "木之路いちる",
+   "reading": "このみちいちる"
+  },
+  {
+   "surface": "木之路　いちる",
+   "reading": "このみちいちる"
+  },
+  {
+   "surface": "木之路 いちる",
+   "reading": "このみちいちる"
+  },
+  {
+   "surface": "木之路",
+   "reading": "このみち"
+  },
+  {
+   "surface": "いちる",
+   "reading": "いちる"
+  },
+  {
+   "surface": "コノミチ",
+   "reading": "このみち"
+  },
+  {
+   "surface": "ジンク・ホワイト",
+   "reading": "じんく・ほわいと"
+  },
+  {
+   "surface": "ジンク・ホワイト２世",
+   "reading": "じんく・ほわいとにせい"
+  },
+  {
+   "surface": "ジンク",
+   "reading": "じんく"
+  },
+  {
+   "surface": "ホワイト",
+   "reading": "ほわいと"
+  },
+  {
+   "surface": "ミスター・ホワイト",
+   "reading": "みすたー・ほわいと"
+  },
+  {
+   "surface": "アクビー・ヒックス",
+   "reading": "あくびー・ひっくす"
+  },
+  {
+   "surface": "アクビー",
+   "reading": "あくびー"
+  },
+  {
+   "surface": "ヒックス",
+   "reading": "ひっくす"
+  },
+  {
+   "surface": "白音若菜",
+   "reading": "しらおとわかな"
+  },
+  {
+   "surface": "白音　若菜",
+   "reading": "しらおとわかな"
+  },
+  {
+   "surface": "白音 若菜",
+   "reading": "しらおとわかな"
+  },
+  {
+   "surface": "白音",
+   "reading": "しらおと"
+  },
+  {
+   "surface": "狼士龍",
+   "reading": "ろうしりゅう"
+  },
+  {
+   "surface": "狼　士龍",
+   "reading": "ろうしりゅう"
+  },
+  {
+   "surface": "狼 士龍",
+   "reading": "ろうしりゅう"
+  },
+  {
+   "surface": "スター・ロウ",
+   "reading": "すたー・ろう"
+  },
+  {
+   "surface": "ロウ捜査官",
+   "reading": "ろうそうさかん"
+  },
+  {
+   "surface": "士龍",
+   "reading": "しりゅう"
+  },
+  {
+   "surface": "シーナ",
+   "reading": "しーな"
+  },
+  {
+   "surface": "天野河丈一郎",
+   "reading": "あまのがわじょういちろう"
+  },
+  {
+   "surface": "天野河　丈一郎",
+   "reading": "あまのがわじょういちろう"
+  },
+  {
+   "surface": "天野河 丈一郎",
+   "reading": "あまのがわじょういちろう"
+  },
+  {
+   "surface": "天野河",
+   "reading": "あまのがわ"
+  },
+  {
+   "surface": "丈一郎",
+   "reading": "じょういちろう"
+  },
+  {
+   "surface": "天野河光",
+   "reading": "あまのがわひかる"
+  },
+  {
+   "surface": "天野河　光",
+   "reading": "あまのがわひかる"
+  },
+  {
+   "surface": "天野河 光",
+   "reading": "あまのがわひかる"
+  },
+  {
+   "surface": "鞍馬純夫",
+   "reading": "くらますみお"
+  },
+  {
+   "surface": "鞍馬　純夫",
+   "reading": "くらますみお"
+  },
+  {
+   "surface": "鞍馬 純夫",
+   "reading": "くらますみお"
+  },
+  {
+   "surface": "鞍馬",
+   "reading": "くらま"
+  },
+  {
+   "surface": "純夫",
+   "reading": "すみお"
+  },
+  {
+   "surface": "小倉真澄",
+   "reading": "おぐらますみ"
+  },
+  {
+   "surface": "小倉　真澄",
+   "reading": "おぐらますみ"
+  },
+  {
+   "surface": "小倉 真澄",
+   "reading": "おぐらますみ"
+  },
+  {
+   "surface": "小倉",
+   "reading": "おぐら"
+  },
+  {
+   "surface": "真澄",
+   "reading": "ますみ"
+  },
+  {
+   "surface": "織戸姫子",
+   "reading": "おりとひめこ"
+  },
+  {
+   "surface": "織戸　姫子",
+   "reading": "おりとひめこ"
+  },
+  {
+   "surface": "織戸 姫子",
+   "reading": "おりとひめこ"
+  },
+  {
+   "surface": "織戸",
+   "reading": "おりと"
+  },
+  {
+   "surface": "姫子",
+   "reading": "ひめこ"
+  },
+  {
+   "surface": "ヒメコ",
+   "reading": "ひめこ"
+  },
+  {
+   "surface": "ディード・マン",
+   "reading": "でぃーど・まん"
+  },
+  {
+   "surface": "ディード",
+   "reading": "でぃーど"
+  },
+  {
+   "surface": "真刈透",
+   "reading": "まかりとおる"
+  },
+  {
+   "surface": "真刈　透",
+   "reading": "まかりとおる"
+  },
+  {
+   "surface": "真刈 透",
+   "reading": "まかりとおる"
+  },
+  {
+   "surface": "真刈",
+   "reading": "まかり"
+  },
+  {
+   "surface": "馬堂一徹",
+   "reading": "ばどういってつ"
+  },
+  {
+   "surface": "馬堂　一徹",
+   "reading": "ばどういってつ"
+  },
+  {
+   "surface": "馬堂 一徹",
+   "reading": "ばどういってつ"
+  },
+  {
+   "surface": "馬堂",
+   "reading": "ばどう"
+  },
+  {
+   "surface": "一徹",
+   "reading": "いってつ"
+  },
+  {
+   "surface": "葛氷見子",
+   "reading": "かずらひみこ"
+  },
+  {
+   "surface": "葛　氷見子",
+   "reading": "かずらひみこ"
+  },
+  {
+   "surface": "葛 氷見子",
+   "reading": "かずらひみこ"
+  },
+  {
+   "surface": "氷見子",
+   "reading": "ひみこ"
+  },
+  {
+   "surface": "葛由卯子",
+   "reading": "かずらゆうこ"
+  },
+  {
+   "surface": "葛　由卯子",
+   "reading": "かずらゆうこ"
+  },
+  {
+   "surface": "葛 由卯子",
+   "reading": "かずらゆうこ"
+  },
+  {
+   "surface": "由卯子",
+   "reading": "ゆうこ"
+  },
+  {
+   "surface": "カズラ",
+   "reading": "かずら"
+  },
+  {
+   "surface": "マニィ・コーチン",
+   "reading": "まにぃ・こーちん"
+  },
+  {
+   "surface": "マニィ",
+   "reading": "まにぃ"
+  },
+  {
+   "surface": "コーチン",
+   "reading": "こーちん"
+  },
+  {
+   "surface": "ダミアン・ヒンジ",
+   "reading": "だみあん・ひんじ"
+  },
+  {
+   "surface": "ダミアン",
+   "reading": "だみあん"
+  },
+  {
+   "surface": "カーネイジ・オンレッド",
+   "reading": "かーねいじ・おんれっど"
+  },
+  {
+   "surface": "カーネイジ",
+   "reading": "かーねいじ"
+  },
+  {
+   "surface": "オンレッド",
+   "reading": "おんれっど"
+  },
+  {
+   "surface": "仮面マスク",
+   "reading": "かめんますく"
+  },
+  {
+   "surface": "仮面マスク２世",
+   "reading": "かめんますくにせい"
+  },
+  {
+   "surface": "赤石葵",
+   "reading": "あかいしあおい"
+  },
+  {
+   "surface": "赤石　葵",
+   "reading": "あかいしあおい"
+  },
+  {
+   "surface": "赤石 葵",
+   "reading": "あかいしあおい"
+  },
+  {
+   "surface": "赤石",
+   "reading": "あかいし"
+  },
+  {
+   "surface": "川崎剛勇",
+   "reading": "かわさきごうゆう"
+  },
+  {
+   "surface": "川崎　剛勇",
+   "reading": "かわさきごうゆう"
+  },
+  {
+   "surface": "川崎 剛勇",
+   "reading": "かわさきごうゆう"
+  },
+  {
+   "surface": "川崎",
+   "reading": "かわさき"
+  },
+  {
+   "surface": "剛勇",
+   "reading": "ごうゆう"
+  },
+  {
+   "surface": "原灰ススム",
+   "reading": "はらばいすすむ"
+  },
+  {
+   "surface": "原灰　ススム",
+   "reading": "はらばいすすむ"
+  },
+  {
+   "surface": "原灰 ススム",
+   "reading": "はらばいすすむ"
+  },
+  {
+   "surface": "原灰",
+   "reading": "はらばい"
+  },
+  {
+   "surface": "メイ",
+   "reading": "めい"
+  },
+  {
+   "surface": "ヒカル",
+   "reading": "ひかる"
+  },
+  {
+   "surface": "マコ",
+   "reading": "まこ"
+  },
+  {
+   "surface": "ミッちゃん",
+   "reading": "みっちゃん"
+  },
+  {
+   "surface": "ノコちゃん",
+   "reading": "のこちゃん"
+  },
+  {
+   "surface": "狼子",
+   "reading": "ろうし"
+  },
+  {
+   "surface": "ミスター・ロウ",
+   "reading": "みすたー・ろう"
+  },
+  {
+   "surface": "狼子（ろうし）",
+   "reading": "ろうし"
+  }
+ ],
+ "aa1": [
+  {
+   "surface": "マヨイ",
+   "reading": "まよい"
+  },
+  {
+   "surface": "成歩堂龍一",
+   "reading": "なるほどうりゅういち"
+  },
+  {
+   "surface": "成歩堂　龍一",
+   "reading": "なるほどうりゅういち"
+  },
+  {
+   "surface": "成歩堂 龍一",
+   "reading": "なるほどうりゅういち"
+  },
+  {
+   "surface": "成歩堂",
+   "reading": "なるほどう"
+  },
+  {
+   "surface": "ナルホド",
+   "reading": "なるほど"
+  },
+  {
+   "surface": "綾里千尋",
+   "reading": "あやさとちひろ"
+  },
+  {
+   "surface": "綾里　千尋",
+   "reading": "あやさとちひろ"
+  },
+  {
+   "surface": "綾里 千尋",
+   "reading": "あやさとちひろ"
+  },
+  {
+   "surface": "綾里",
+   "reading": "あやさと"
+  },
+  {
+   "surface": "千尋",
+   "reading": "ちひろ"
+  },
+  {
+   "surface": "綾里真宵",
+   "reading": "あやさとまよい"
+  },
+  {
+   "surface": "綾里　真宵",
+   "reading": "あやさとまよい"
+  },
+  {
+   "surface": "綾里 真宵",
+   "reading": "あやさとまよい"
+  },
+  {
+   "surface": "真宵",
+   "reading": "まよい"
+  },
+  {
+   "surface": "綾里春美",
+   "reading": "あやさとはるみ"
+  },
+  {
+   "surface": "綾里　春美",
+   "reading": "あやさとはるみ"
+  },
+  {
+   "surface": "綾里 春美",
+   "reading": "あやさとはるみ"
+  },
+  {
+   "surface": "春美",
+   "reading": "はるみ"
+  },
+  {
+   "surface": "綾里舞子",
+   "reading": "あやさとまいこ"
+  },
+  {
+   "surface": "綾里　舞子",
+   "reading": "あやさとまいこ"
+  },
+  {
+   "surface": "綾里 舞子",
+   "reading": "あやさとまいこ"
+  },
+  {
+   "surface": "舞子",
+   "reading": "まいこ"
+  },
+  {
+   "surface": "御剣怜侍",
+   "reading": "みつるぎれいじ"
+  },
+  {
+   "surface": "御剣　怜侍",
+   "reading": "みつるぎれいじ"
+  },
+  {
+   "surface": "御剣 怜侍",
+   "reading": "みつるぎれいじ"
+  },
+  {
+   "surface": "御剣",
+   "reading": "みつるぎ"
+  },
+  {
+   "surface": "怜侍",
+   "reading": "れいじ"
+  },
+  {
+   "surface": "ミツルギ",
+   "reading": "みつるぎ"
+  },
+  {
+   "surface": "御剣信",
+   "reading": "みつるぎしん"
+  },
+  {
+   "surface": "御剣　信",
+   "reading": "みつるぎしん"
+  },
+  {
+   "surface": "御剣 信",
+   "reading": "みつるぎしん"
+  },
+  {
+   "surface": "矢張政志",
+   "reading": "やはりまさし"
+  },
+  {
+   "surface": "矢張　政志",
+   "reading": "やはりまさし"
+  },
+  {
+   "surface": "矢張 政志",
+   "reading": "やはりまさし"
+  },
+  {
+   "surface": "矢張",
+   "reading": "やはり"
+  },
+  {
+   "surface": "政志",
+   "reading": "まさし"
+  },
+  {
+   "surface": "糸鋸圭介",
+   "reading": "いとのこぎりけいすけ"
+  },
+  {
+   "surface": "糸鋸　圭介",
+   "reading": "いとのこぎりけいすけ"
+  },
+  {
+   "surface": "糸鋸 圭介",
+   "reading": "いとのこぎりけいすけ"
+  },
+  {
+   "surface": "糸鋸",
+   "reading": "いとのこぎり"
+  },
+  {
+   "surface": "圭介",
+   "reading": "けいすけ"
+  },
+  {
+   "surface": "イトノコギリ",
+   "reading": "いとのこぎり"
+  },
+  {
+   "surface": "イトノコ",
+   "reading": "いとのこ"
+  },
+  {
+   "surface": "狩魔豪",
+   "reading": "かるまごう"
+  },
+  {
+   "surface": "狩魔　豪",
+   "reading": "かるまごう"
+  },
+  {
+   "surface": "狩魔 豪",
+   "reading": "かるまごう"
+  },
+  {
+   "surface": "狩魔",
+   "reading": "かるま"
+  },
+  {
+   "surface": "狩魔冥",
+   "reading": "かるまめい"
+  },
+  {
+   "surface": "狩魔　冥",
+   "reading": "かるまめい"
+  },
+  {
+   "surface": "狩魔 冥",
+   "reading": "かるまめい"
+  },
+  {
+   "surface": "亜内武文",
+   "reading": "あうちたけふみ"
+  },
+  {
+   "surface": "亜内　武文",
+   "reading": "あうちたけふみ"
+  },
+  {
+   "surface": "亜内 武文",
+   "reading": "あうちたけふみ"
+  },
+  {
+   "surface": "亜内",
+   "reading": "あうち"
+  },
+  {
+   "surface": "高日美佳",
+   "reading": "たかびみか"
+  },
+  {
+   "surface": "高日　美佳",
+   "reading": "たかびみか"
+  },
+  {
+   "surface": "高日 美佳",
+   "reading": "たかびみか"
+  },
+  {
+   "surface": "高日",
+   "reading": "たかび"
+  },
+  {
+   "surface": "山野星雄",
+   "reading": "やまのほしお"
+  },
+  {
+   "surface": "山野　星雄",
+   "reading": "やまのほしお"
+  },
+  {
+   "surface": "山野 星雄",
+   "reading": "やまのほしお"
+  },
+  {
+   "surface": "山野",
+   "reading": "やまの"
+  },
+  {
+   "surface": "松竹梅世",
+   "reading": "しょうちくうめよ"
+  },
+  {
+   "surface": "松竹　梅世",
+   "reading": "しょうちくうめよ"
+  },
+  {
+   "surface": "松竹 梅世",
+   "reading": "しょうちくうめよ"
+  },
+  {
+   "surface": "松竹",
+   "reading": "しょうちく"
+  },
+  {
+   "surface": "梅世",
+   "reading": "うめよ"
+  },
+  {
+   "surface": "小中大",
+   "reading": "こなかまさる"
+  },
+  {
+   "surface": "小中　大",
+   "reading": "こなかまさる"
+  },
+  {
+   "surface": "小中 大",
+   "reading": "こなかまさる"
+  },
+  {
+   "surface": "小中",
+   "reading": "こなか"
+  },
+  {
+   "surface": "星影宇宙ノ介",
+   "reading": "ほしかげそらのすけ"
+  },
+  {
+   "surface": "星影　宇宙ノ介",
+   "reading": "ほしかげそらのすけ"
+  },
+  {
+   "surface": "星影 宇宙ノ介",
+   "reading": "ほしかげそらのすけ"
+  },
+  {
+   "surface": "星影",
+   "reading": "ほしかげ"
+  },
+  {
+   "surface": "宇宙ノ介",
+   "reading": "そらのすけ"
+  },
+  {
+   "surface": "荷星三郎",
+   "reading": "にぼしさぶろう"
+  },
+  {
+   "surface": "荷星　三郎",
+   "reading": "にぼしさぶろう"
+  },
+  {
+   "surface": "荷星 三郎",
+   "reading": "にぼしさぶろう"
+  },
+  {
+   "surface": "荷星",
+   "reading": "にぼし"
+  },
+  {
+   "surface": "大場カオル",
+   "reading": "おおばかおる"
+  },
+  {
+   "surface": "大場　カオル",
+   "reading": "おおばかおる"
+  },
+  {
+   "surface": "大場 カオル",
+   "reading": "おおばかおる"
+  },
+  {
+   "surface": "大場",
+   "reading": "おおば"
+  },
+  {
+   "surface": "オバチャン",
+   "reading": "おばちゃん"
+  },
+  {
+   "surface": "衣袋武志",
+   "reading": "いぶくろたけし"
+  },
+  {
+   "surface": "衣袋　武志",
+   "reading": "いぶくろたけし"
+  },
+  {
+   "surface": "衣袋 武志",
+   "reading": "いぶくろたけし"
+  },
+  {
+   "surface": "衣袋",
+   "reading": "いぶくろ"
+  },
+  {
+   "surface": "間宮由美子",
+   "reading": "まみやゆみこ"
+  },
+  {
+   "surface": "間宮　由美子",
+   "reading": "まみやゆみこ"
+  },
+  {
+   "surface": "間宮 由美子",
+   "reading": "まみやゆみこ"
+  },
+  {
+   "surface": "間宮",
+   "reading": "まみや"
+  },
+  {
+   "surface": "大滝九太",
+   "reading": "おおたききゅうた"
+  },
+  {
+   "surface": "大滝　九太",
+   "reading": "おおたききゅうた"
+  },
+  {
+   "surface": "大滝 九太",
+   "reading": "おおたききゅうた"
+  },
+  {
+   "surface": "大滝",
+   "reading": "おおたき"
+  },
+  {
+   "surface": "宇在拓也",
+   "reading": "うざいたくや"
+  },
+  {
+   "surface": "宇在　拓也",
+   "reading": "うざいたくや"
+  },
+  {
+   "surface": "宇在 拓也",
+   "reading": "うざいたくや"
+  },
+  {
+   "surface": "宇在",
+   "reading": "うざい"
+  },
+  {
+   "surface": "姫神サクラ",
+   "reading": "ひめがみさくら"
+  },
+  {
+   "surface": "姫神　サクラ",
+   "reading": "ひめがみさくら"
+  },
+  {
+   "surface": "姫神 サクラ",
+   "reading": "ひめがみさくら"
+  },
+  {
+   "surface": "姫神",
+   "reading": "ひめがみ"
+  },
+  {
+   "surface": "生倉雪夫",
+   "reading": "なまくらゆきお"
+  },
+  {
+   "surface": "生倉　雪夫",
+   "reading": "なまくらゆきお"
+  },
+  {
+   "surface": "生倉 雪夫",
+   "reading": "なまくらゆきお"
+  },
+  {
+   "surface": "生倉",
+   "reading": "なまくら"
+  },
+  {
+   "surface": "大沢木ナツミ",
+   "reading": "おおさわぎなつみ"
+  },
+  {
+   "surface": "大沢木　ナツミ",
+   "reading": "おおさわぎなつみ"
+  },
+  {
+   "surface": "大沢木 ナツミ",
+   "reading": "おおさわぎなつみ"
+  },
+  {
+   "surface": "大沢木",
+   "reading": "おおさわぎ"
+  },
+  {
+   "surface": "灰根高太郎",
+   "reading": "はいねこうたろう"
+  },
+  {
+   "surface": "灰根　高太郎",
+   "reading": "はいねこうたろう"
+  },
+  {
+   "surface": "灰根 高太郎",
+   "reading": "はいねこうたろう"
+  },
+  {
+   "surface": "灰根",
+   "reading": "はいね"
+  },
+  {
+   "surface": "宝月茜",
+   "reading": "ほうづきあかね"
+  },
+  {
+   "surface": "宝月　茜",
+   "reading": "ほうづきあかね"
+  },
+  {
+   "surface": "宝月 茜",
+   "reading": "ほうづきあかね"
+  },
+  {
+   "surface": "宝月",
+   "reading": "ほうづき"
+  },
+  {
+   "surface": "宝月巴",
+   "reading": "ほうづきともえ"
+  },
+  {
+   "surface": "宝月　巴",
+   "reading": "ほうづきともえ"
+  },
+  {
+   "surface": "宝月 巴",
+   "reading": "ほうづきともえ"
+  },
+  {
+   "surface": "市ノ谷響華",
+   "reading": "いちのたにきょうか"
+  },
+  {
+   "surface": "市ノ谷　響華",
+   "reading": "いちのたにきょうか"
+  },
+  {
+   "surface": "市ノ谷 響華",
+   "reading": "いちのたにきょうか"
+  },
+  {
+   "surface": "市ノ谷",
+   "reading": "いちのたに"
+  },
+  {
+   "surface": "罪門恭介",
+   "reading": "ざいもんきょうすけ"
+  },
+  {
+   "surface": "罪門　恭介",
+   "reading": "ざいもんきょうすけ"
+  },
+  {
+   "surface": "罪門 恭介",
+   "reading": "ざいもんきょうすけ"
+  },
+  {
+   "surface": "罪門",
+   "reading": "ざいもん"
+  },
+  {
+   "surface": "罪門直斗",
+   "reading": "ざいもんなおと"
+  },
+  {
+   "surface": "罪門　直斗",
+   "reading": "ざいもんなおと"
+  },
+  {
+   "surface": "罪門 直斗",
+   "reading": "ざいもんなおと"
+  },
+  {
+   "surface": "直斗",
+   "reading": "なおと"
+  },
+  {
+   "surface": "巌徒海慈",
+   "reading": "がんとかいじ"
+  },
+  {
+   "surface": "巌徒　海慈",
+   "reading": "がんとかいじ"
+  },
+  {
+   "surface": "巌徒 海慈",
+   "reading": "がんとかいじ"
+  },
+  {
+   "surface": "巌徒",
+   "reading": "がんと"
+  },
+  {
+   "surface": "多田敷道夫",
+   "reading": "ただしきみちお"
+  },
+  {
+   "surface": "多田敷　道夫",
+   "reading": "ただしきみちお"
+  },
+  {
+   "surface": "多田敷 道夫",
+   "reading": "ただしきみちお"
+  },
+  {
+   "surface": "多田敷",
+   "reading": "ただしき"
+  },
+  {
+   "surface": "原灰ススム",
+   "reading": "はらばいすすむ"
+  },
+  {
+   "surface": "原灰　ススム",
+   "reading": "はらばいすすむ"
+  },
+  {
+   "surface": "原灰 ススム",
+   "reading": "はらばいすすむ"
+  },
+  {
+   "surface": "原灰",
+   "reading": "はらばい"
+  },
+  {
+   "surface": "青影丈",
+   "reading": "あおかげじょう"
+  },
+  {
+   "surface": "青影　丈",
+   "reading": "あおかげじょう"
+  },
+  {
+   "surface": "青影 丈",
+   "reading": "あおかげじょう"
+  },
+  {
+   "surface": "青影",
+   "reading": "あおかげ"
+  },
+  {
+   "surface": "サイバンチョ",
+   "reading": "さいばんちょ"
+  }
+ ],
+ "aai2": [
+  {
+   "surface": "秤",
+   "reading": "はかり"
+  },
+  {
+   "surface": "一柳万才",
+   "reading": "いちやなぎばんさい"
+  },
+  {
+   "surface": "一柳　万才",
+   "reading": "いちやなぎばんさい"
+  },
+  {
+   "surface": "一柳 万才",
+   "reading": "いちやなぎばんさい"
+  },
+  {
+   "surface": "一柳万次",
+   "reading": "いちやなぎばんじ"
+  },
+  {
+   "surface": "一柳　万次",
+   "reading": "いちやなぎばんじ"
+  },
+  {
+   "surface": "一柳 万次",
+   "reading": "いちやなぎばんじ"
+  },
+  {
+   "surface": "一柳",
+   "reading": "いちやなぎ"
+  },
+  {
+   "surface": "万才",
+   "reading": "ばんさい"
+  },
+  {
+   "surface": "万次",
+   "reading": "ばんじ"
+  },
+  {
+   "surface": "大滝九太",
+   "reading": "おおたききゅうた"
+  },
+  {
+   "surface": "大滝　九太",
+   "reading": "おおたききゅうた"
+  },
+  {
+   "surface": "大滝 九太",
+   "reading": "おおたききゅうた"
+  },
+  {
+   "surface": "大滝",
+   "reading": "おおたき"
+  },
+  {
+   "surface": "九太",
+   "reading": "きゅうた"
+  },
+  {
+   "surface": "優海一美",
+   "reading": "ゆうみかずみ"
+  },
+  {
+   "surface": "優海　一美",
+   "reading": "ゆうみかずみ"
+  },
+  {
+   "surface": "優海 一美",
+   "reading": "ゆうみかずみ"
+  },
+  {
+   "surface": "優海",
+   "reading": "ゆうみ"
+  },
+  {
+   "surface": "一美",
+   "reading": "かずみ"
+  },
+  {
+   "surface": "美和マリー",
+   "reading": "みわまりー"
+  },
+  {
+   "surface": "美和　マリー",
+   "reading": "みわまりー"
+  },
+  {
+   "surface": "美和 マリー",
+   "reading": "みわまりー"
+  },
+  {
+   "surface": "美和",
+   "reading": "みわ"
+  },
+  {
+   "surface": "みーちゃん",
+   "reading": "みーちゃん"
+  },
+  {
+   "surface": "氷堂伊作",
+   "reading": "ひょうどういさく"
+  },
+  {
+   "surface": "氷堂　伊作",
+   "reading": "ひょうどういさく"
+  },
+  {
+   "surface": "氷堂 伊作",
+   "reading": "ひょうどういさく"
+  },
+  {
+   "surface": "氷堂伊織",
+   "reading": "ひょうどういおり"
+  },
+  {
+   "surface": "氷堂　伊織",
+   "reading": "ひょうどういおり"
+  },
+  {
+   "surface": "氷堂 伊織",
+   "reading": "ひょうどういおり"
+  },
+  {
+   "surface": "氷堂",
+   "reading": "ひょうどう"
+  },
+  {
+   "surface": "伊作",
+   "reading": "いさく"
+  },
+  {
+   "surface": "伊織",
+   "reading": "いおり"
+  },
+  {
+   "surface": "一誠",
+   "reading": "いっせい"
+  },
+  {
+   "surface": "内藤馬乃介",
+   "reading": "ないとうまのすけ"
+  },
+  {
+   "surface": "内藤　馬乃介",
+   "reading": "ないとうまのすけ"
+  },
+  {
+   "surface": "内藤 馬乃介",
+   "reading": "ないとうまのすけ"
+  },
+  {
+   "surface": "内藤",
+   "reading": "ないとう"
+  },
+  {
+   "surface": "馬乃介",
+   "reading": "まのすけ"
+  },
+  {
+   "surface": "鳳院坊了賢",
+   "reading": "ほういんぼうりょうけん"
+  },
+  {
+   "surface": "鳳院坊　了賢",
+   "reading": "ほういんぼうりょうけん"
+  },
+  {
+   "surface": "鳳院坊 了賢",
+   "reading": "ほういんぼうりょうけん"
+  },
+  {
+   "surface": "鳳院坊",
+   "reading": "ほういんぼう"
+  },
+  {
+   "surface": "了賢",
+   "reading": "りょうけん"
+  },
+  {
+   "surface": "信楽盾之",
+   "reading": "しがらきたてゆき"
+  },
+  {
+   "surface": "信楽　盾之",
+   "reading": "しがらきたてゆき"
+  },
+  {
+   "surface": "信楽 盾之",
+   "reading": "しがらきたてゆき"
+  },
+  {
+   "surface": "信楽",
+   "reading": "しがらき"
+  },
+  {
+   "surface": "盾之",
+   "reading": "たてゆき"
+  },
+  {
+   "surface": "緒屋敷司",
+   "reading": "おやしきつかさ"
+  },
+  {
+   "surface": "緒屋敷　司",
+   "reading": "おやしきつかさ"
+  },
+  {
+   "surface": "緒屋敷 司",
+   "reading": "おやしきつかさ"
+  },
+  {
+   "surface": "緒屋敷",
+   "reading": "おやしき"
+  },
+  {
+   "surface": "亀井隆二",
+   "reading": "かめいりゅうじ"
+  },
+  {
+   "surface": "亀井　隆二",
+   "reading": "かめいりゅうじ"
+  },
+  {
+   "surface": "亀井 隆二",
+   "reading": "かめいりゅうじ"
+  },
+  {
+   "surface": "亀井",
+   "reading": "かめい"
+  },
+  {
+   "surface": "隆二",
+   "reading": "りゅうじ"
+  },
+  {
+   "surface": "猿代草太",
+   "reading": "さるしろそうた"
+  },
+  {
+   "surface": "猿代　草太",
+   "reading": "さるしろそうた"
+  },
+  {
+   "surface": "猿代 草太",
+   "reading": "さるしろそうた"
+  },
+  {
+   "surface": "猿代",
+   "reading": "さるしろ"
+  },
+  {
+   "surface": "草太",
+   "reading": "そうた"
+  },
+  {
+   "surface": "風見豊",
+   "reading": "かざみゆたか"
+  },
+  {
+   "surface": "風見　豊",
+   "reading": "かざみゆたか"
+  },
+  {
+   "surface": "風見 豊",
+   "reading": "かざみゆたか"
+  },
+  {
+   "surface": "風見",
+   "reading": "かざみ"
+  },
+  {
+   "surface": "相沢詩紋",
+   "reading": "あいざわしもん"
+  },
+  {
+   "surface": "相沢　詩紋",
+   "reading": "あいざわしもん"
+  },
+  {
+   "surface": "相沢 詩紋",
+   "reading": "あいざわしもん"
+  },
+  {
+   "surface": "相沢",
+   "reading": "あいざわ"
+  },
+  {
+   "surface": "詩紋",
+   "reading": "しもん"
+  },
+  {
+   "surface": "折中秀治",
+   "reading": "おりなかしゅうじ"
+  },
+  {
+   "surface": "折中　秀治",
+   "reading": "おりなかしゅうじ"
+  },
+  {
+   "surface": "折中 秀治",
+   "reading": "おりなかしゅうじ"
+  },
+  {
+   "surface": "折中",
+   "reading": "おりなか"
+  },
+  {
+   "surface": "秀治",
+   "reading": "しゅうじ"
+  },
+  {
+   "surface": "一柳弓彦",
+   "reading": "いちやなぎゆみひこ"
+  },
+  {
+   "surface": "一柳　弓彦",
+   "reading": "いちやなぎゆみひこ"
+  },
+  {
+   "surface": "一柳 弓彦",
+   "reading": "いちやなぎゆみひこ"
+  },
+  {
+   "surface": "弓彦",
+   "reading": "ゆみひこ"
+  },
+  {
+   "surface": "白瀬渡",
+   "reading": "しらせわたる"
+  },
+  {
+   "surface": "白瀬　渡",
+   "reading": "しらせわたる"
+  },
+  {
+   "surface": "白瀬 渡",
+   "reading": "しらせわたる"
+  },
+  {
+   "surface": "白瀬",
+   "reading": "しらせ"
+  },
+  {
+   "surface": "天海一誠",
+   "reading": "てんかいいっせい"
+  },
+  {
+   "surface": "天海　一誠",
+   "reading": "てんかいいっせい"
+  },
+  {
+   "surface": "天海 一誠",
+   "reading": "てんかいいっせい"
+  },
+  {
+   "surface": "天海",
+   "reading": "てんかい"
+  },
+  {
+   "surface": "水鏡秤",
+   "reading": "みかがみはかり"
+  },
+  {
+   "surface": "水鏡　秤",
+   "reading": "みかがみはかり"
+  },
+  {
+   "surface": "水鏡 秤",
+   "reading": "みかがみはかり"
+  },
+  {
+   "surface": "水鏡",
+   "reading": "みかがみ"
+  },
+  {
+   "surface": "王帝君",
+   "reading": "おうていくん"
+  },
+  {
+   "surface": "王　帝君",
+   "reading": "おうていくん"
+  },
+  {
+   "surface": "王 帝君",
+   "reading": "おうていくん"
+  },
+  {
+   "surface": "帝君",
+   "reading": "ていくん"
+  },
+  {
+   "surface": "外城涯",
+   "reading": "とじろがい"
+  },
+  {
+   "surface": "外城　涯",
+   "reading": "とじろがい"
+  },
+  {
+   "surface": "外城 涯",
+   "reading": "とじろがい"
+  },
+  {
+   "surface": "外城",
+   "reading": "とじろ"
+  },
+  {
+   "surface": "速水ミキコ",
+   "reading": "はやみみきこ"
+  },
+  {
+   "surface": "速水　ミキコ",
+   "reading": "はやみみきこ"
+  },
+  {
+   "surface": "速水 ミキコ",
+   "reading": "はやみみきこ"
+  },
+  {
+   "surface": "速水",
+   "reading": "はやみ"
+  },
+  {
+   "surface": "ミキコ",
+   "reading": "みきこ"
+  },
+  {
+   "surface": "田中太郎",
+   "reading": "たなかたろう"
+  },
+  {
+   "surface": "田中　太郎",
+   "reading": "たなかたろう"
+  },
+  {
+   "surface": "田中 太郎",
+   "reading": "たなかたろう"
+  },
+  {
+   "surface": "間宮由美子",
+   "reading": "まみやゆみこ"
+  },
+  {
+   "surface": "間宮　由美子",
+   "reading": "まみやゆみこ"
+  },
+  {
+   "surface": "間宮 由美子",
+   "reading": "まみやゆみこ"
+  },
+  {
+   "surface": "間宮",
+   "reading": "まみや"
+  },
+  {
+   "surface": "由美子",
+   "reading": "ゆみこ"
+  },
+  {
+   "surface": "山野星雄",
+   "reading": "やまのほしお"
+  },
+  {
+   "surface": "山野　星雄",
+   "reading": "やまのほしお"
+  },
+  {
+   "surface": "山野 星雄",
+   "reading": "やまのほしお"
+  },
+  {
+   "surface": "山野",
+   "reading": "やまの"
+  },
+  {
+   "surface": "星雄",
+   "reading": "ほしお"
+  },
+  {
+   "surface": "大沢木ナツミ",
+   "reading": "おおさわぎなつみ"
+  },
+  {
+   "surface": "大沢木　ナツミ",
+   "reading": "おおさわぎなつみ"
+  },
+  {
+   "surface": "大沢木 ナツミ",
+   "reading": "おおさわぎなつみ"
+  },
+  {
+   "surface": "大沢木",
+   "reading": "おおさわぎ"
+  },
+  {
+   "surface": "天流斎マシス",
+   "reading": "てんりゅうさいましす"
+  },
+  {
+   "surface": "天流斎　マシス",
+   "reading": "てんりゅうさいましす"
+  },
+  {
+   "surface": "天流斎 マシス",
+   "reading": "てんりゅうさいましす"
+  },
+  {
+   "surface": "天流斎",
+   "reading": "てんりゅうさい"
+  },
+  {
+   "surface": "マシス",
+   "reading": "ましす"
+  },
+  {
+   "surface": "武藤",
+   "reading": "むとう"
+  },
+  {
+   "surface": "伊丹",
+   "reading": "いたみ"
+  },
+  {
+   "surface": "荷星",
+   "reading": "にぼし"
+  },
+  {
+   "surface": "ソウタ",
+   "reading": "そうた"
+  },
+  {
+   "surface": "ミカガミ",
+   "reading": "みかがみ"
+  },
+  {
+   "surface": "マノスケ",
+   "reading": "まのすけ"
+  },
+  {
+   "surface": "デリシー",
+   "reading": "でりしー"
+  },
+  {
+   "surface": "デリシー・スコーン",
+   "reading": "でりしー・すこーん"
+  },
+  {
+   "surface": "ポール・ホリック",
+   "reading": "ぽーる・ほりっく"
+  },
+  {
+   "surface": "ラトー",
+   "reading": "らとー"
+  },
+  {
+   "surface": "ルーサー",
+   "reading": "るーさー"
+  },
+  {
+   "surface": "アリー",
+   "reading": "ありー"
+  },
+  {
+   "surface": "ミリカ",
+   "reading": "みりか"
+  },
+  {
+   "surface": "アジゾウ",
+   "reading": "あじぞう"
+  },
+  {
+   "surface": "タテユキ",
+   "reading": "たてゆき"
+  },
+  {
+   "surface": "オリナカ",
+   "reading": "おりなか"
+  },
+  {
+   "surface": "ルミコ",
+   "reading": "るみこ"
+  },
+  {
+   "surface": "マミヤ",
+   "reading": "まみや"
+  },
+  {
+   "surface": "ユミヒコ",
+   "reading": "ゆみひこ"
+  },
+  {
+   "surface": "イチヤナギ",
+   "reading": "いちやなぎ"
+  },
+  {
+   "surface": "シガラキ",
+   "reading": "しがらき"
+  },
+  {
+   "surface": "サザエモン",
+   "reading": "さざえもん"
+  }
+ ],
+ "aa2": [
+  {
+   "surface": "マヨイ",
+   "reading": "まよい"
+  },
+  {
+   "surface": "王都楼真悟",
+   "reading": "おうとろうしんご"
+  },
+  {
+   "surface": "王都楼　真悟",
+   "reading": "おうとろうしんご"
+  },
+  {
+   "surface": "王都楼 真悟",
+   "reading": "おうとろうしんご"
+  },
+  {
+   "surface": "王都楼",
+   "reading": "おうとろう"
+  },
+  {
+   "surface": "真悟",
+   "reading": "しんご"
+  },
+  {
+   "surface": "藤見野イサオ",
+   "reading": "ふじみのいさお"
+  },
+  {
+   "surface": "藤見野　イサオ",
+   "reading": "ふじみのいさお"
+  },
+  {
+   "surface": "藤見野 イサオ",
+   "reading": "ふじみのいさお"
+  },
+  {
+   "surface": "藤見野",
+   "reading": "ふじみの"
+  },
+  {
+   "surface": "イサオ",
+   "reading": "いさお"
+  },
+  {
+   "surface": "華宮霧緒",
+   "reading": "かみやきりお"
+  },
+  {
+   "surface": "華宮　霧緒",
+   "reading": "かみやきりお"
+  },
+  {
+   "surface": "華宮 霧緒",
+   "reading": "かみやきりお"
+  },
+  {
+   "surface": "華宮",
+   "reading": "かみや"
+  },
+  {
+   "surface": "霧緒",
+   "reading": "きりお"
+  },
+  {
+   "surface": "霧崎哲郎",
+   "reading": "きりさきてつろう"
+  },
+  {
+   "surface": "霧崎　哲郎",
+   "reading": "きりさきてつろう"
+  },
+  {
+   "surface": "霧崎 哲郎",
+   "reading": "きりさきてつろう"
+  },
+  {
+   "surface": "霧崎",
+   "reading": "きりさき"
+  },
+  {
+   "surface": "哲郎",
+   "reading": "てつろう"
+  },
+  {
+   "surface": "葉中のどか",
+   "reading": "はなかのどか"
+  },
+  {
+   "surface": "葉中　のどか",
+   "reading": "はなかのどか"
+  },
+  {
+   "surface": "葉中 のどか",
+   "reading": "はなかのどか"
+  },
+  {
+   "surface": "葉中",
+   "reading": "はなか"
+  },
+  {
+   "surface": "葉中未実",
+   "reading": "はなかみみ"
+  },
+  {
+   "surface": "葉中　未実",
+   "reading": "はなかみみ"
+  },
+  {
+   "surface": "葉中 未実",
+   "reading": "はなかみみ"
+  },
+  {
+   "surface": "未実",
+   "reading": "みみ"
+  },
+  {
+   "surface": "諸平野貴雅",
+   "reading": "もろへいやたかまさ"
+  },
+  {
+   "surface": "諸平野　貴雅",
+   "reading": "もろへいやたかまさ"
+  },
+  {
+   "surface": "諸平野 貴雅",
+   "reading": "もろへいやたかまさ"
+  },
+  {
+   "surface": "諸平野",
+   "reading": "もろへいや"
+  },
+  {
+   "surface": "貴雅",
+   "reading": "たかまさ"
+  },
+  {
+   "surface": "須々木マコ",
+   "reading": "すずきまこ"
+  },
+  {
+   "surface": "須々木　マコ",
+   "reading": "すずきまこ"
+  },
+  {
+   "surface": "須々木 マコ",
+   "reading": "すずきまこ"
+  },
+  {
+   "surface": "須々木",
+   "reading": "すずき"
+  },
+  {
+   "surface": "町尾守",
+   "reading": "まちおまもる"
+  },
+  {
+   "surface": "町尾　守",
+   "reading": "まちおまもる"
+  },
+  {
+   "surface": "町尾 守",
+   "reading": "まちおまもる"
+  },
+  {
+   "surface": "町尾",
+   "reading": "まちお"
+  },
+  {
+   "surface": "富田松夫",
+   "reading": "とみたまつお"
+  },
+  {
+   "surface": "富田　松夫",
+   "reading": "とみたまつお"
+  },
+  {
+   "surface": "富田 松夫",
+   "reading": "とみたまつお"
+  },
+  {
+   "surface": "富田",
+   "reading": "とみた"
+  },
+  {
+   "surface": "松夫",
+   "reading": "まつお"
+  },
+  {
+   "surface": "木住勉",
+   "reading": "きずみべん"
+  },
+  {
+   "surface": "木住　勉",
+   "reading": "きずみべん"
+  },
+  {
+   "surface": "木住 勉",
+   "reading": "きずみべん"
+  },
+  {
+   "surface": "木住",
+   "reading": "きずみ"
+  },
+  {
+   "surface": "木下大作",
+   "reading": "きのしただいさく"
+  },
+  {
+   "surface": "木下　大作",
+   "reading": "きのしただいさく"
+  },
+  {
+   "surface": "木下 大作",
+   "reading": "きのしただいさく"
+  },
+  {
+   "surface": "木下",
+   "reading": "きのした"
+  },
+  {
+   "surface": "木下一平",
+   "reading": "きのしたいっぺい"
+  },
+  {
+   "surface": "木下　一平",
+   "reading": "きのしたいっぺい"
+  },
+  {
+   "surface": "木下 一平",
+   "reading": "きのしたいっぺい"
+  },
+  {
+   "surface": "一平",
+   "reading": "いっぺい"
+  },
+  {
+   "surface": "山田耕平",
+   "reading": "やまだこうへい"
+  },
+  {
+   "surface": "山田　耕平",
+   "reading": "やまだこうへい"
+  },
+  {
+   "surface": "山田 耕平",
+   "reading": "やまだこうへい"
+  },
+  {
+   "surface": "山田",
+   "reading": "やまだ"
+  },
+  {
+   "surface": "耕平",
+   "reading": "こうへい"
+  },
+  {
+   "surface": "立見七百人",
+   "reading": "たちみなおと"
+  },
+  {
+   "surface": "立見　七百人",
+   "reading": "たちみなおと"
+  },
+  {
+   "surface": "立見 七百人",
+   "reading": "たちみなおと"
+  },
+  {
+   "surface": "立見",
+   "reading": "たちみ"
+  },
+  {
+   "surface": "七百人",
+   "reading": "なおと"
+  },
+  {
+   "surface": "立見里香",
+   "reading": "たちみりか"
+  },
+  {
+   "surface": "立見　里香",
+   "reading": "たちみりか"
+  },
+  {
+   "surface": "立見 里香",
+   "reading": "たちみりか"
+  },
+  {
+   "surface": "里香",
+   "reading": "りか"
+  },
+  {
+   "surface": "天野由利恵",
+   "reading": "あまのゆりえ"
+  },
+  {
+   "surface": "天野　由利恵",
+   "reading": "あまのゆりえ"
+  },
+  {
+   "surface": "天野 由利恵",
+   "reading": "あまのゆりえ"
+  },
+  {
+   "surface": "天野",
+   "reading": "あまの"
+  },
+  {
+   "surface": "由利恵",
+   "reading": "ゆりえ"
+  },
+  {
+   "surface": "綾里供子",
+   "reading": "あやさときょうこ"
+  },
+  {
+   "surface": "綾里　供子",
+   "reading": "あやさときょうこ"
+  },
+  {
+   "surface": "綾里 供子",
+   "reading": "あやさときょうこ"
+  },
+  {
+   "surface": "綾里",
+   "reading": "あやさと"
+  },
+  {
+   "surface": "供子",
+   "reading": "きょうこ"
+  },
+  {
+   "surface": "左々右エ門",
+   "reading": "さざえもん"
+  },
+  {
+   "surface": "サザエモン",
+   "reading": "さざえもん"
+  },
+  {
+   "surface": "堀田",
+   "reading": "ほった"
+  }
+ ],
+ "aa3": [
+  {
+   "surface": "マヨイ",
+   "reading": "まよい"
+  },
+  {
+   "surface": "美柳ちなみ",
+   "reading": "みやなぎちなみ"
+  },
+  {
+   "surface": "美柳　ちなみ",
+   "reading": "みやなぎちなみ"
+  },
+  {
+   "surface": "美柳 ちなみ",
+   "reading": "みやなぎちなみ"
+  },
+  {
+   "surface": "美柳",
+   "reading": "みやなぎ"
+  },
+  {
+   "surface": "美柳勇希",
+   "reading": "みやなぎゆうき"
+  },
+  {
+   "surface": "美柳　勇希",
+   "reading": "みやなぎゆうき"
+  },
+  {
+   "surface": "美柳 勇希",
+   "reading": "みやなぎゆうき"
+  },
+  {
+   "surface": "勇希",
+   "reading": "ゆうき"
+  },
+  {
+   "surface": "尾並田美散",
+   "reading": "おなみだみちる"
+  },
+  {
+   "surface": "尾並田　美散",
+   "reading": "おなみだみちる"
+  },
+  {
+   "surface": "尾並田 美散",
+   "reading": "おなみだみちる"
+  },
+  {
+   "surface": "尾並田",
+   "reading": "おなみだ"
+  },
+  {
+   "surface": "美散",
+   "reading": "みちる"
+  },
+  {
+   "surface": "神乃木荘龍",
+   "reading": "かみのぎそうりゅう"
+  },
+  {
+   "surface": "神乃木　荘龍",
+   "reading": "かみのぎそうりゅう"
+  },
+  {
+   "surface": "神乃木 荘龍",
+   "reading": "かみのぎそうりゅう"
+  },
+  {
+   "surface": "神乃木",
+   "reading": "かみのぎ"
+  },
+  {
+   "surface": "荘龍",
+   "reading": "そうりゅう"
+  },
+  {
+   "surface": "天流斎エリス",
+   "reading": "てんりゅうさいえりす"
+  },
+  {
+   "surface": "天流斎　エリス",
+   "reading": "てんりゅうさいえりす"
+  },
+  {
+   "surface": "天流斎 エリス",
+   "reading": "てんりゅうさいえりす"
+  },
+  {
+   "surface": "天流斎",
+   "reading": "てんりゅうさい"
+  },
+  {
+   "surface": "エリス",
+   "reading": "えりす"
+  },
+  {
+   "surface": "天流斎マシス",
+   "reading": "てんりゅうさいましす"
+  },
+  {
+   "surface": "天流斎　マシス",
+   "reading": "てんりゅうさいましす"
+  },
+  {
+   "surface": "天流斎 マシス",
+   "reading": "てんりゅうさいましす"
+  },
+  {
+   "surface": "マシス",
+   "reading": "ましす"
+  },
+  {
+   "surface": "星威岳哀牙",
+   "reading": "ほしいだけあいが"
+  },
+  {
+   "surface": "星威岳　哀牙",
+   "reading": "ほしいだけあいが"
+  },
+  {
+   "surface": "星威岳 哀牙",
+   "reading": "ほしいだけあいが"
+  },
+  {
+   "surface": "星威岳",
+   "reading": "ほしいだけ"
+  },
+  {
+   "surface": "哀牙",
+   "reading": "あいが"
+  },
+  {
+   "surface": "天杉優作",
+   "reading": "あますぎゆうさく"
+  },
+  {
+   "surface": "天杉　優作",
+   "reading": "あますぎゆうさく"
+  },
+  {
+   "surface": "天杉 優作",
+   "reading": "あますぎゆうさく"
+  },
+  {
+   "surface": "天杉",
+   "reading": "あますぎ"
+  },
+  {
+   "surface": "優作",
+   "reading": "ゆうさく"
+  },
+  {
+   "surface": "天杉希華",
+   "reading": "あますぎまれか"
+  },
+  {
+   "surface": "天杉　希華",
+   "reading": "あますぎまれか"
+  },
+  {
+   "surface": "天杉 希華",
+   "reading": "あますぎまれか"
+  },
+  {
+   "surface": "希華",
+   "reading": "まれか"
+  },
+  {
+   "surface": "毒島黒兵衛",
+   "reading": "ぶすじまくろべえ"
+  },
+  {
+   "surface": "毒島　黒兵衛",
+   "reading": "ぶすじまくろべえ"
+  },
+  {
+   "surface": "毒島 黒兵衛",
+   "reading": "ぶすじまくろべえ"
+  },
+  {
+   "surface": "毒島",
+   "reading": "ぶすじま"
+  },
+  {
+   "surface": "黒兵衛",
+   "reading": "くろべえ"
+  },
+  {
+   "surface": "本土坊薫",
+   "reading": "ほんどぼうかおる"
+  },
+  {
+   "surface": "本土坊　薫",
+   "reading": "ほんどぼうかおる"
+  },
+  {
+   "surface": "本土坊 薫",
+   "reading": "ほんどぼうかおる"
+  },
+  {
+   "surface": "本土坊",
+   "reading": "ほんどぼう"
+  },
+  {
+   "surface": "芝九蔵虎ノ助",
+   "reading": "しばくぞうとらのすけ"
+  },
+  {
+   "surface": "芝九蔵　虎ノ助",
+   "reading": "しばくぞうとらのすけ"
+  },
+  {
+   "surface": "芝九蔵 虎ノ助",
+   "reading": "しばくぞうとらのすけ"
+  },
+  {
+   "surface": "芝九蔵",
+   "reading": "しばくぞう"
+  },
+  {
+   "surface": "虎ノ助",
+   "reading": "とらのすけ"
+  },
+  {
+   "surface": "鹿羽権太",
+   "reading": "しかばねごんた"
+  },
+  {
+   "surface": "鹿羽　権太",
+   "reading": "しかばねごんた"
+  },
+  {
+   "surface": "鹿羽 権太",
+   "reading": "しかばねごんた"
+  },
+  {
+   "surface": "鹿羽",
+   "reading": "しかばね"
+  },
+  {
+   "surface": "権太",
+   "reading": "ごんた"
+  },
+  {
+   "surface": "鹿羽うらみ",
+   "reading": "しかばねうらみ"
+  },
+  {
+   "surface": "鹿羽　うらみ",
+   "reading": "しかばねうらみ"
+  },
+  {
+   "surface": "鹿羽 うらみ",
+   "reading": "しかばねうらみ"
+  },
+  {
+   "surface": "呑田菊三",
+   "reading": "のんだきくぞう"
+  },
+  {
+   "surface": "呑田　菊三",
+   "reading": "のんだきくぞう"
+  },
+  {
+   "surface": "呑田 菊三",
+   "reading": "のんだきくぞう"
+  },
+  {
+   "surface": "呑田",
+   "reading": "のんだ"
+  },
+  {
+   "surface": "菊三",
+   "reading": "きくぞう"
+  },
+  {
+   "surface": "無久井里子",
+   "reading": "むくいさとこ"
+  },
+  {
+   "surface": "無久井　里子",
+   "reading": "むくいさとこ"
+  },
+  {
+   "surface": "無久井 里子",
+   "reading": "むくいさとこ"
+  },
+  {
+   "surface": "無久井",
+   "reading": "むくい"
+  },
+  {
+   "surface": "里子",
+   "reading": "さとこ"
+  },
+  {
+   "surface": "五十嵐将兵",
+   "reading": "いがらししょうへい"
+  },
+  {
+   "surface": "五十嵐　将兵",
+   "reading": "いがらししょうへい"
+  },
+  {
+   "surface": "五十嵐 将兵",
+   "reading": "いがらししょうへい"
+  },
+  {
+   "surface": "五十嵐",
+   "reading": "いがらし"
+  },
+  {
+   "surface": "将兵",
+   "reading": "しょうへい"
+  },
+  {
+   "surface": "岡高夫",
+   "reading": "おかたかお"
+  },
+  {
+   "surface": "岡　高夫",
+   "reading": "おかたかお"
+  },
+  {
+   "surface": "岡 高夫",
+   "reading": "おかたかお"
+  },
+  {
+   "surface": "高夫",
+   "reading": "たかお"
+  },
+  {
+   "surface": "毘忌尼",
+   "reading": "びきに"
+  },
+  {
+   "surface": "マレカ",
+   "reading": "まれか"
+  },
+  {
+   "surface": "クラリス・ホンドボー",
+   "reading": "くらりす・ほんどぼー"
+  },
+  {
+   "surface": "ホンドボー",
+   "reading": "ほんどぼー"
+  }
+ ]
+}

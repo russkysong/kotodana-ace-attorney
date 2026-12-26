@@ -1,0 +1,33 @@
+Kotodana Ace Attorney
+
+Code: Apache License 2.0.
+Word data in data/ours and data/cc-by-sa: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+data/ours was written for this reader.
+
+data/cc-by-sa/common_words_ko.json
+  From JMdict, the property of the Electronic Dictionary Research and Development Group,
+  used in conformance with the Group's licence.
+  https://www.edrdg.org/jmdict/j_jmdict.html
+  https://www.edrdg.org/edrdg/licence.html
+  Changes: selected entries; Korean meanings written for Kotodana from the English,
+  and 133 entries of our own.
+
+data/cc-by-sa/glossary_auto_ko.json and data/cc-by-sa/jmdict_compound_allowlist.json
+  From JMdict, the property of the Electronic Dictionary Research and Development Group,
+  used in conformance with the Group's licence.
+  https://www.edrdg.org/jmdict/j_jmdict.html
+  https://www.edrdg.org/edrdg/licence.html
+  Changes: selected entries; Korean meanings translated from the English by machine.
+
+data/cc-by-sa/hanja_ko.json
+  From KANJIDIC2, the property of the Electronic Dictionary Research and Development Group,
+  used in conformance with the Group's licence. Korean readings by Charles Muller.
+  https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+  From the Unihan database, Unicode License v3. Copyright Unicode, Inc.
+  https://www.unicode.org/charts/unihan.html
+  https://www.unicode.org/license.txt
+  Changes: one Korean reading per character, merged from both sources, with three corrections.
+
+data/SOURCES.json records the source, licence and changes for each file.

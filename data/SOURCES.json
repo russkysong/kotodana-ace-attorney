@@ -1,0 +1,84 @@
+{
+ "ours/character_names.json": {
+  "source": "Kotodana Ace Attorney",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "holds": "Character names and their readings"
+ },
+ "ours/game_readings.json": {
+  "source": "Kotodana Ace Attorney",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "holds": "Readings chosen by the words around them"
+ },
+ "ours/glossary_verified_ko.json": {
+  "source": "Kotodana Ace Attorney",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "holds": "Korean meanings written for this reader"
+ },
+ "ours/glossary_worldview_ko.json": {
+  "source": "Kotodana Ace Attorney",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "holds": "Korean explanations of names and terms from the games"
+ },
+ "ours/name_spelling_ko.json": {
+  "source": "Kotodana Ace Attorney",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "holds": "Korean spellings of names"
+ },
+ "ours/pronunciation_overrides.json": {
+  "source": "Kotodana Ace Attorney",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "holds": "Corrections for the pronounce button"
+ },
+ "ours/reading_overrides.json": {
+  "source": "Kotodana Ace Attorney",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "holds": "Furigana corrections"
+ },
+ "ours/word_senses_ko.json": {
+  "source": "Kotodana Ace Attorney",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "holds": "Korean meanings for words the dictionary cannot settle alone"
+ },
+ "cc-by-sa/common_words_ko.json": {
+  "source": "JMdict, Electronic Dictionary Research and Development Group (EDRDG)",
+  "link": "https://www.edrdg.org/jmdict/j_jmdict.html",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://www.edrdg.org/edrdg/licence.html",
+  "changes": "Selected entries; Korean meanings written for Kotodana from the English; word types simplified; 133 entries of our own"
+ },
+ "cc-by-sa/glossary_auto_ko.json": {
+  "source": "JMdict, Electronic Dictionary Research and Development Group (EDRDG)",
+  "link": "https://www.edrdg.org/jmdict/j_jmdict.html",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://www.edrdg.org/edrdg/licence.html",
+  "changes": "Selected entries; Korean meanings translated from the English by machine"
+ },
+ "cc-by-sa/jmdict_compound_allowlist.json": {
+  "source": "JMdict, Electronic Dictionary Research and Development Group (EDRDG)",
+  "link": "https://www.edrdg.org/jmdict/j_jmdict.html",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://www.edrdg.org/edrdg/licence.html",
+  "changes": "Selected compound words with their readings"
+ },
+ "cc-by-sa/hanja_ko.json": {
+  "source": "KANJIDIC2 (EDRDG; Korean readings by Charles Muller) and Unihan (Unicode, Inc.)",
+  "link": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+  "licence": "CC-BY-SA-4.0",
+  "licence_link": "https://www.edrdg.org/edrdg/licence.html",
+  "also": {
+   "source": "Unihan database",
+   "link": "https://www.unicode.org/charts/unihan.html",
+   "licence": "Unicode-3.0",
+   "licence_link": "https://www.unicode.org/license.txt"
+  },
+  "changes": "One Korean reading per character, merged from both sources, with three corrections"
+ }
+}
