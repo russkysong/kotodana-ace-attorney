@@ -2,6 +2,8 @@
 
 Read the original Japanese scripts of the Ace Attorney games in your browser, with furigana, Korean word meanings and a word notebook. You build the reader on your own computer from your own copy of the game.
 
+An unofficial fan project: Capcom has not made it or approved it. [LEGAL.md](LEGAL.md) says what it claims and what it does not.
+
 It covers five games in two Steam collections:
 
 | Steam collection | Games | Extra step |
@@ -17,7 +19,7 @@ It covers five games in two Steam collections:
 
 <img src="docs/phone.png" width="320" alt="The reader on a phone">
 
-Lines in these pictures are from Capcom's videos: [Investigations promotion video](https://www.youtube.com/watch?v=CHp0DSVqk-w) (1:28), [Investigations launch trailer](https://www.youtube.com/watch?v=dGgbYI98p28) (0:17), [series introduction video](https://www.youtube.com/watch?v=J0HHlCcfjuw) (6:08) and [Trilogy update trailer](https://www.youtube.com/watch?v=jXMpyJwJ0dk) (1:40).
+Lines in these pictures are from Capcom's videos: [Investigations promotion video](https://www.youtube.com/watch?v=CHp0DSVqk-w) (1:28), [Investigations launch trailer](https://www.youtube.com/watch?v=dGgbYI98p28) (0:17), [series introduction video](https://www.youtube.com/watch?v=J0HHlCcfjuw) (6:08) and [Trilogy update trailer](https://www.youtube.com/watch?v=jXMpyJwJ0dk) (1:40). They are quoted only to show what the reader does; the text belongs to Capcom.
 
 ## What you can do
 
@@ -93,7 +95,7 @@ The files go here:
 
 The Trilogy's script files are locked, and this project does not include the key. If you have it, put both values in `local/settings.toml`, which the first run creates.
 
-Without it, the Trilogy is skipped and Investigations still builds.
+The key is yours to obtain. The reader uses only the two values you type in: it does not ship the key, look it up for you, or take it out of the game. Opening a lock on a copy you own counts as a separate act from reading the work in Korea, Japan and the United States, so it is left for you to decide ([LEGAL.md](LEGAL.md) sets out the rules). Without a key the Trilogy is skipped, and Investigations, whose scripts are not locked, still builds.
 
 ## If something goes wrong
 
@@ -108,7 +110,7 @@ Without it, the Trilogy is skipped and Investigations still builds.
 
 ## What is in this project
 
-It has the code that builds the reader, our own word notes and open dictionary data. It has no game script, pictures, sound or key. The pages you build contain your game's script. They stay in `output/`, which git ignores.
+It has the code that builds the reader, our own word notes and open dictionary data. It has no game script, pictures, sound, key or game file. The pages you build contain your game's script. They stay in `output/`, which git ignores. They are for your own reading, so please do not publish them.
 
 ## Dictionary data
 
@@ -117,7 +119,7 @@ It has the code that builds the reader, our own word notes and open dictionary d
 | Common word meanings | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) by EDRDG; Korean written for [Kotodana](https://github.com/russkysong/kotodana) | CC BY-SA 4.0 |
 | Other word meanings | JMdict; translated from English to Korean by machine | CC BY-SA 4.0 |
 | Korean readings of kanji | [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) by EDRDG, with Korean readings by Charles Muller; [Unihan](https://www.unicode.org/charts/unihan.html) | CC BY-SA 4.0; Unicode License v3 |
-| Names, notes and corrections | This project | CC BY-SA 4.0 |
+| Names, notes and corrections | This project | CC BY-SA 4.0 for our own notes; entries naming Capcom's characters and terms are not ours to license ([LEGAL.md](LEGAL.md)) |
 
 `NOTICE` and `data/SOURCES.json` list every file and what was changed.
 
@@ -127,4 +129,8 @@ Code: Apache License 2.0. Word data: CC BY-SA 4.0.
 
 ## Unofficial fan project
 
-This project is not made or approved by Capcom. Ace Attorney and its scripts belong to Capcom. This page will be taken down if Capcom tells me to remove it.
+This project is not made, approved or endorsed by Capcom. Ace Attorney, 逆転裁判 and Phoenix Wright are trademarks of Capcom; the games and their scripts belong to Capcom. It is an individual, non-commercial work, and follows [Capcom's Fan Content Guidelines](https://www.capcom-games.com/en/fan-content-guidelines/) where they apply. No Capcom logo and no game title logo is used.
+
+Nothing of the game is distributed here: no script, pictures, sound, files or key. What you build from your own copy stays in `output/`; please do not publish it.
+
+This project will be taken down, or the part objected to removed, if Capcom asks. [LEGAL.md](LEGAL.md) sets out what is claimed and what is not.
