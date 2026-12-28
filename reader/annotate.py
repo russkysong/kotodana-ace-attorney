@@ -50,6 +50,8 @@ class Annotated:
     """The text with every word that has kanji written as its reading."""
     meanings: list[str] = field(default_factory=list)
     terms: list[dict] = field(default_factory=list)
+    spoken_rows: list[str] = field(default_factory=list)
+    """Each row's text with every word that has kanji written as its reading — read-aloud's units."""
 
     def add_text(self, text: str) -> None:
         self.html += html.escape(text)
@@ -88,9 +90,14 @@ class Annotator:
         for number, row in enumerate(rows):
             if number:
                 result.html += "<br>"
+            result.spoken_rows.append("")
             lead, tail = "".join(rows[:number])[-LINE_CONTEXT:], "".join(rows[number + 1:])[:LINE_CONTEXT]
             self._annotate_row(result, row, lead, tail)
         return result
+
+    def annotate_line(self, text: str) -> Annotated:
+        """One text box's rows, each kept apart so read-aloud can replay them one by one."""
+        return self.annotate(text)
 
     def _annotate_row(self, result: Annotated, text: str, lead: str, tail: str) -> None:
         cursor = 0
@@ -99,6 +106,7 @@ class Annotator:
             self._add_word(result, span, entry, category)
             cursor = span.end
         result.add_text(text[cursor:])
+        result.spoken_rows[-1] = result.spoken
 
     def _words(self, text: str, lead: str, tail: str) -> Iterator[tuple[Span, Entry, str]]:
         tokens = self._analyzer.tokenize(text)

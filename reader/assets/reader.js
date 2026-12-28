@@ -133,16 +133,79 @@
 
   // The kana reading is spoken, not the written form, so the voice can't misread kanji.
   // data-say replaces it for words the voice still says wrong.
+  const japaneseVoice = () => {
+    const voices = speechSynthesis.getVoices().filter((voice) => voice.lang.toLowerCase().startsWith('ja'));
+    return voices.find((voice) => /日本語|Kyoko|Otoya|Google/.test(voice.name)) || voices[0] || null;
+  };
   byId('glossary-speak').addEventListener('click', () => {
     const { say, reading, word } = activeWord.dataset;
     const speech = new SpeechSynthesisUtterance(say || reading || word);
     speech.lang = 'ja-JP';
     speech.rate = .9;
-    const voices = speechSynthesis.getVoices().filter((voice) => voice.lang.toLowerCase().startsWith('ja'));
-    speech.voice = voices.find((voice) => /日本語|Kyoko|Otoya|Google/.test(voice.name)) || voices[0] || null;
+    speech.voice = japaneseVoice();
     speechSynthesis.cancel();
     speechSynthesis.speak(speech);
   });
+
+  /* Read aloud from a speech line: Satori Reader-style replay of the scene's rows,
+     following the furigana readings written into data-read at build time. */
+  const SPEAKER = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8v4h3l4 3.5v-11L6.5 8z M13.5 7.5a3.5 3.5 0 0 1 0 5M15.5 5a7 7 0 0 1 0 10"/></svg>';
+  const REDUCED_MOTION = matchMedia('(prefers-reduced-motion: reduce)');
+  const replayButton = () => {
+    const made = element('button', 'line-replay');
+    made.type = 'button';
+    made.setAttribute('aria-label', 'ここから読み上げ');
+    made.innerHTML = SPEAKER;
+    return made;
+  };
+  let readingLine = null;
+  const stopReading = () => {
+    speechSynthesis.cancel();
+    if (readingLine) readingLine.classList.remove('is-reading-current');
+    readingLine = null;
+  };
+  const followReading = (line) => {
+    if (readingLine) readingLine.classList.remove('is-reading-current');
+    readingLine = line;
+    line.classList.add('is-reading-current');
+    // Keep the row in view without fighting the reader's own scrolling.
+    const at = line.getBoundingClientRect();
+    const top = at.top - Math.max(48, header.offsetHeight);
+    if (top < 0 || at.bottom > window.innerHeight - 16) {
+      line.scrollIntoView({ block: 'center', behavior: REDUCED_MOTION.matches ? 'auto' : 'smooth' });
+    }
+  };
+  const playFrom = (button) => {
+    if (button.classList.contains('is-playing')) { stopReading(); return; }
+    const line = button.closest('.vn-line');
+    const rows = JSON.parse(line.dataset.read || '[]').filter((row) => row.trim());
+    if (!rows.length) return;
+    speechSynthesis.cancel();
+    let index = 0;
+    let playing = true;
+    const settle = () => { playing = false; button.classList.remove('is-playing'); };
+    const speakNext = () => {
+      if (!playing || index >= rows.length) { settle(); return; }
+      followReading(line);
+      const speech = new SpeechSynthesisUtterance(rows[index++]);
+      speech.lang = 'ja-JP';
+      speech.rate = .9;
+      speech.voice = japaneseVoice();
+      speech.onend = speakNext;
+      speech.onerror = settle;
+      speechSynthesis.speak(speech);
+    };
+    button.classList.add('is-playing');
+    speakNext();
+  };
+  readingArea.querySelectorAll('.vn-line[data-read]').forEach((line) => {
+    const caption = line.querySelector('figcaption');
+    if (!caption) return;
+    const button = replayButton();
+    button.addEventListener('click', () => playFrom(button));
+    caption.append(button);
+  });
+  window.addEventListener('pagehide', () => { speechSynthesis.cancel(); });
 
   const onWord = (type, action) => readingArea.addEventListener(type, (event) => {
     const word = event.target.closest(WORDS);

@@ -51,6 +51,17 @@ class Annotating(unittest.TestCase):
         self.assertEqual([line[0] for line in page.search_lines], ["L1", "L2"])
         json.dumps(page.terms)
 
+    def test_speech_lines_carry_the_readings_to_read_aloud(self):
+        line = speech("机の上に猫がいる。")
+        page = render_page(GAME, scene(line), Position(None, None, 1, 1), self.annotator)
+        self.assertIn("data-read=", page.html)
+        rows = json.loads(page.html.split("data-read='", 1)[1].split("'", 1)[0])
+        self.assertEqual(rows, ["つくえのうえにねこがいる。"])
+        narration = render_page(
+            GAME, scene(ScriptLine(None, "机の上に猫がいる。")), Position(None, None, 1, 1), self.annotator
+        )
+        self.assertNotIn("data-read=", narration.html)
+
 
 class Layout(unittest.TestCase):
     def test_pressed_reply_goes_under_its_statement(self):

@@ -5,6 +5,7 @@ import html
 import re
 from dataclasses import dataclass, field, replace
 from itertools import groupby
+import json
 from pathlib import Path
 from string import Template
 
@@ -183,7 +184,7 @@ class BodyWriter:
 
     def _line(self, line: ScriptLine, markup: str) -> str:
         line_id = f"L{len(self.search_lines) + 1}"
-        annotated = self._annotator.annotate(line.text)
+        annotated = self._annotator.annotate_line(line.text)
         written, spoken = search_key(line.text), search_key(annotated.spoken)
         self.search_lines.append([
             line_id, written, spoken if spoken != written else "",
@@ -192,7 +193,12 @@ class BodyWriter:
         ])
         for term in annotated.terms:
             self.terms.setdefault(term["key"], term)
-        return markup.replace("{id}", line_id).replace("{text}", annotated.html)
+        markup = markup.replace("{id}", line_id).replace("{text}", annotated.html)
+        if line.kind == "speech" and annotated.spoken_rows:
+            # Read-aloud speaks the furigana reading, row by row, so the voice never meets a kanji.
+            spoken_rows = json.dumps(annotated.spoken_rows, ensure_ascii=False)
+            markup = markup.replace('id="' + line_id + '"', f'id="{line_id}" data-read=\'{spoken_rows}\'')
+        return markup
 
 
 @dataclass(frozen=True)
