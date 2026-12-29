@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent
 
 # Every kind of file this project has. Anything else fails, so a new kind needs a line here.
 KNOWN_FILES = (
-    ".gitignore", "LICENSE", "NOTICE", "README.md", "requirements.txt", "game_versions.json",
+    ".gitignore", "LICENSE", "LEGAL.md", "NOTICE", "README.md", "requirements.txt", "game_versions.json",
     "build.py", "check.py", "settings.py", "start-mac.command", "start-windows.bat",
     "reader/*.py", "trilogy/*.py", "investigations/*.py", "tests/*.py",
     "reader/assets/index.html", "reader/assets/library.*", "reader/assets/page.html", "reader/assets/reader.*",
