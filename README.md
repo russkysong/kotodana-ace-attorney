@@ -9,7 +9,7 @@ It covers five games in two Steam collections:
 | Steam collection | Games | Extra step |
 | --- | --- | --- |
 | [Ace Attorney Investigations Collection](https://store.steampowered.com/app/2401970/) | 1 and 2 | None |
-| [Phoenix Wright: Ace Attorney Trilogy](https://store.steampowered.com/app/787480/) | 1, 2 and 3 | Needs a key that is not included ([see below](#ace-attorney-trilogy)) |
+| [Phoenix Wright: Ace Attorney Trilogy](https://store.steampowered.com/app/787480/) | 1, 2 and 3 | Needs you to unlock its files first ([see below](#ace-attorney-trilogy)) |
 
 **Word meanings are in Korean.** Menus and buttons are in Japanese and Korean.
 
@@ -93,9 +93,19 @@ The files go here:
 
 ## Ace Attorney Trilogy
 
-The Trilogy's script files are locked, and this project does not include the key. If you have it, put both values in `local/settings.toml`, which the first run creates.
+The Trilogy is optional. Its script files are locked by Capcom, and this project does not unlock them and contains nothing that does. Without unlocked files the Trilogy is skipped, and Investigations, whose scripts are not locked, still builds.
 
-The key is yours to obtain. The reader uses only the two values you type in: it does not ship the key, look it up for you, or take it out of the game. Opening a lock on a copy you own counts as a separate act from reading the work in Korea, Japan and the United States, so it is left for you to decide ([LEGAL.md](LEGAL.md) sets out the rules). Without a key the Trilogy is skipped, and Investigations, whose scripts are not locked, still builds.
+If you want the Trilogy, unlock its files yourself, with your own copy of the game and software this project does not supply, and put them here:
+
+```text
+local/decrypted/GS1/   the unlocked files from the game's GS1/scenario folder
+local/decrypted/GS2/   the same for GS2
+local/decrypted/GS3/   the same for GS3
+```
+
+That is `sc*_text.mdt`, `sys_mes.mdt`, `gs1_ba.bin` and `gs1_sel.bin` (GS2, GS3 likewise), taken from `PWAAT_Data/StreamingAssets/GS1/scenario` in the game's files. Opening a lock on a copy you own counts as a separate act from reading the work in Korea, Japan and the United States, so it is left for you to decide ([LEGAL.md](LEGAL.md) sets out the rules).
+
+For reference, the container: a PBKDF2-HMAC-SHA1 key from the password and salt (1000 rounds, 32 bytes) gives an AES-128 key (first 16 bytes) and IV (last 16 bytes); the files are AES-128-CBC with PKCS#7 padding.
 
 ## If something goes wrong
 
@@ -103,8 +113,7 @@ The key is yours to obtain. The reader uses only the two values you type in: it 
 | --- | --- |
 | Not found in Steam's usual folders | Paste the folder that contains `GK12.exe` (Investigations) or `PWAAT.exe` (Trilogy). |
 | This game version is not supported | The game was updated. Check here for a newer release of this project. |
-| Trilogy was not built: the key is not included | Expected if you have not added it. Investigations is not affected. |
-| The key did not open the script files | Check both values in `local/settings.toml`. |
+| Trilogy was not built: its script files are locked | Expected unless you unlocked them yourself (see [Ace Attorney Trilogy](#ace-attorney-trilogy)). Investigations is not affected. |
 | macOS will not open the start file | Open **System Settings**, then **Privacy & Security**, and choose **Open Anyway**. |
 | Python 3.13 not found | Install it from the link above, then open the start file again. |
 

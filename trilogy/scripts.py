@@ -1,16 +1,9 @@
-"""Opens the Trilogy's script files (.mdt) and splits them into text boxes and jump commands."""
+"""Reads unlocked Trilogy script files (.mdt) and splits them into text boxes and jump commands."""
 from __future__ import annotations
 
-import hashlib
 import struct
 import unicodedata
 from dataclasses import dataclass
-from pathlib import Path
-
-from Crypto.Cipher import AES
-from Crypto.Util.Padding import unpad
-
-KEY_ROUNDS = 1000
 # Characters are stored as code point + 128, commands as the numbers below that.
 FIRST_CHARACTER = 128
 LINE_BREAK = 1
@@ -33,23 +26,6 @@ SCRIPT_CHARACTERS = (
     (0x20, 0x7E), (0xA5, 0xA5), (0xB7, 0xB7), (0x2000, 0x206F), (0x25A0, 0x26FF),
     (0x3000, 0x30FF), (0x4E00, 0x9FFF), (0xFF00, 0xFFEF),
 )
-
-
-class WrongKey(Exception):
-    pass
-
-
-class ScriptKey:
-    def __init__(self, password: str, salt: str):
-        derived = hashlib.pbkdf2_hmac("sha1", password.encode(), salt.encode(), KEY_ROUNDS, 32)
-        self._key, self._iv = derived[:16], derived[16:]
-
-    def open(self, path: Path) -> bytes:
-        locked = path.read_bytes()
-        try:
-            return unpad(AES.new(self._key, AES.MODE_CBC, self._iv).decrypt(locked), AES.block_size)
-        except ValueError:
-            raise WrongKey(path.name) from None
 
 
 @dataclass(frozen=True)

@@ -1,4 +1,4 @@
-"""Where the games are, and the Trilogy key. Both are kept in local/settings.toml, which git ignores."""
+"""Where the games are, in local/settings.toml, and where your unlocked Trilogy files go."""
 from __future__ import annotations
 
 import json
@@ -8,6 +8,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 PATH = Path(__file__).resolve().parent / "local" / "settings.toml"
+DECRYPTED = PATH.with_name("decrypted")
 MAC_STEAM = Path.home() / "Library/Application Support/Steam"
 STEAM_LIBRARIES = {
     "win32": [Path("C:/Program Files (x86)/Steam"), Path("C:/Program Files/Steam")],
@@ -48,21 +49,18 @@ TRILOGY = Collection(
 @dataclass
 class Settings:
     folders: dict[str, str] = field(default_factory=dict)
-    key: dict[str, str] = field(default_factory=dict)
 
     @classmethod
     def load(cls) -> Settings:
         if not PATH.is_file():
             return cls()
         payload = tomllib.loads(PATH.read_text(encoding="utf-8"))
-        return cls(payload.get("folders", {}), payload.get("trilogy_key", {}))
+        return cls(payload.get("folders", {}))
 
     def save(self) -> None:
         PATH.parent.mkdir(exist_ok=True)
-        key = {"password": "", "salt": "", **self.key}
         PATH.write_text(
-            "# The folders that hold GK12.exe and PWAAT.exe.\n[folders]\n" + _lines(self.folders)
-            + "\n# The Trilogy's script files are locked. Their key is not included.\n[trilogy_key]\n" + _lines(key),
+            "# The folders that hold GK12.exe and PWAAT.exe.\n[folders]\n" + _lines(self.folders),
             encoding="utf-8",
         )
 

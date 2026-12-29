@@ -10,7 +10,7 @@ import re
 import struct
 from pathlib import Path
 
-from trilogy.scripts import ScriptKey, Section
+from trilogy.scripts import Section
 from trilogy.walkthrough import Topic
 
 TABLES = json.loads((Path(__file__).with_name("tables") / "investigation.json").read_text(encoding="utf-8"))
@@ -21,16 +21,16 @@ SPLIT_FILE = re.compile(r"(sc\d+(?:_\d+)*)[a-z]?")
 class Labels:
     """The game's own names of topics and rooms."""
 
-    def __init__(self, scenario: Path, number: int, key: ScriptKey):
-        self.topics = _read_labels(scenario / f"gs{number}_sel.bin", key)
-        self.rooms = _read_labels(scenario / f"gs{number}_ba.bin", key)
+    def __init__(self, scenario: Path, number: int):
+        self.topics = _read_labels(scenario / f"gs{number}_sel.bin")
+        self.rooms = _read_labels(scenario / f"gs{number}_ba.bin")
 
 
-def _read_labels(path: Path, key: ScriptKey) -> list[str]:
+def _read_labels(path: Path) -> list[str]:
     """Each label is a number, then text that ends in a zero."""
     if not path.is_file():
         return []
-    blob = key.open(path)
+    blob = path.read_bytes()
     words = struct.unpack_from(f"<{len(blob) // 2}H", blob)
     labels: list[str] = []
     index = 1

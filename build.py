@@ -20,8 +20,7 @@ import trilogy.build
 from reader.analyzer import Analyzer
 from reader.library import library_file, write_game, write_index
 from reader.page import Game
-from settings import INVESTIGATIONS, PATH, TRILOGY, Collection, Settings
-from trilogy.scripts import ScriptKey, WrongKey
+from settings import DECRYPTED, INVESTIGATIONS, PATH, TRILOGY, Collection, Settings
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / "output"
@@ -45,24 +44,32 @@ def checksum(files: list[Path]) -> str:
     return total.hexdigest()
 
 
-def script_key(settings: Settings) -> ScriptKey:
-    password, salt = settings.key.get("password"), settings.key.get("salt")
-    if not password or not salt:
-        raise Problem(f"its script files are locked and the key is not included. If you have it, put it in {PATH}.")
-    return ScriptKey(password, salt)
+def decrypted_folder(game: Game) -> Path | None:
+    """Your own unlocked copies of one Trilogy game's script files: local/decrypted/GS1, GS2 or GS3."""
+    base = DECRYPTED / f"GS{trilogy.build.GAMES.index(game) + 1}"
+    for folder in (base / "scenario", base):
+        if folder.is_dir() and any(folder.glob("sc*_text.mdt")):
+            return folder
+    return None
 
 
-def build(game: Game, install: Path, settings: Settings, analyzer: Analyzer) -> int:
-    key = script_key(settings) if GAMES[game] is TRILOGY else None
-    files = (trilogy if key else investigations).build.used_files(install, game)
+def build(game: Game, install: Path, analyzer: Analyzer) -> int:
+    trilogy_game = GAMES[game] is TRILOGY
+    files = (trilogy if trilogy_game else investigations).build.used_files(install, game)
     if not files:
         raise Problem(f"the Japanese script is missing from {install}. Check the game's files in Steam.")
     if checksum(files) != VERSIONS[game.id]:
         raise Problem("this version of the game is not supported. Look for a newer release of this project.")
-    try:
-        cases = trilogy.build.read_cases(install, game, key) if key else investigations.build.read_cases(install, game)
-    except WrongKey:
-        raise Problem(f"the key in {PATH} did not open the script files.") from None
+    if trilogy_game:
+        folder = decrypted_folder(game)
+        if folder is None:
+            raise Problem(
+                f"its script files are locked and this project does not unlock them. Unlock them yourself and put the "
+                f"files in {DECRYPTED / f'GS{trilogy.build.GAMES.index(game) + 1}'} (see the README)."
+            )
+        cases = trilogy.build.read_cases(folder, game)
+    else:
+        cases = investigations.build.read_cases(install, game)
     return write_game(OUTPUT, game, cases, analyzer)
 
 
@@ -98,7 +105,7 @@ def build_all(games: list[Game]) -> None:
         print(f"{game.title} ({game.id}): ", end="", flush=True)
         started = time.monotonic()
         try:
-            scenes = build(game, folder, settings, analyzer)
+            scenes = build(game, folder, analyzer)
         except Problem as problem:
             print(f"not built: {problem}")
         except Exception:

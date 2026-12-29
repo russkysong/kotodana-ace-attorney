@@ -3,11 +3,10 @@ import struct
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
-from Crypto.Cipher import AES
-from Crypto.Util.Padding import pad
-
-from trilogy.scripts import ScriptKey, WrongKey, entry_sections, parse_sections
+import build
+from trilogy.scripts import entry_sections, parse_sections
 from trilogy.walkthrough import walkthrough
 
 SPEAKER, LINE_BREAK, CLICK, JUMP, MENU, STATEMENT, LEAVE = 14, 1, 2, 10, 8, 15, 120
@@ -39,14 +38,23 @@ class Scripts(unittest.TestCase):
         self.assertEqual(parse_sections(blob)[0].boxes, [(2, "雨だ。\n寒い。"), (2, "傘は。"), (3, "ない。")])
         self.assertEqual(entry_sections(blob), [0])
 
-    def test_key_opens_only_its_own_files(self):
-        right, wrong = ScriptKey("example", "example"), ScriptKey("example", "other")
-        with tempfile.TemporaryDirectory() as folder:
-            path = Path(folder) / "sc0_text.mdt"
-            path.write_bytes(AES.new(right._key, AES.MODE_CBC, right._iv).encrypt(pad(b"plain" * 40, AES.block_size)))
-            self.assertEqual(right.open(path), b"plain" * 40)
-            with self.assertRaises(WrongKey):
-                wrong.open(path)
+
+
+class DecryptedFiles(unittest.TestCase):
+    def test_unlocked_files_are_found_per_trilogy_game(self):
+        games = build.trilogy.build.GAMES
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(build, "DECRYPTED", Path(folder)):
+            self.assertIsNone(build.decrypted_folder(games[0]))
+            game_folder = Path(folder) / "GS1"
+            game_folder.mkdir()
+            self.assertIsNone(build.decrypted_folder(games[0]))
+            (game_folder / "sc0_text.mdt").write_bytes(b"x")
+            self.assertEqual(build.decrypted_folder(games[0]), game_folder)
+            nested = Path(folder) / "GS2" / "scenario"
+            nested.mkdir(parents=True)
+            (nested / "sc0_text.mdt").write_bytes(b"x")
+            self.assertEqual(build.decrypted_folder(games[1]), nested)
+            self.assertIsNone(build.decrypted_folder(games[2]))
 
 
 class Walkthrough(unittest.TestCase):

@@ -90,7 +90,7 @@ class Command(unittest.TestCase):
         self.addCleanup(patched.stop)
 
     def test_settings_survive_being_saved(self):
-        written = settings.Settings({"trilogy": r"D:\Games\逆転 \"1\""}, {"password": "\\", "salt": "c"})
+        written = settings.Settings({"trilogy": r"D:\Games\逆転 \"1\""})
         written.save()
         self.assertEqual(settings.Settings.load(), written)
 

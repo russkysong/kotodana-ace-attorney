@@ -14,7 +14,7 @@ from reader.library import Case
 from reader.page import Game, Scene
 from reader.script_line import ScriptLine
 from trilogy.investigation import Investigation, Labels
-from trilogy.scripts import ScriptKey, entry_sections, parse_sections
+from trilogy.scripts import entry_sections, parse_sections
 from trilogy.walkthrough import walkthrough
 
 PRESS_LABEL = "待った！"
@@ -44,15 +44,15 @@ def used_files(install: Path, game: Game) -> list[Path]:
     return [*(path for _, path in _script_files(folder)), *(path for path in others if path.is_file())]
 
 
-def read_cases(install: Path, game: Game, key: ScriptKey) -> list[Case]:
-    folder = scenario_folder(install, game)
-    labels = Labels(folder, GAMES.index(game) + 1, key)
-    named = _first_game_cases(folder) if game.id == "aa1" else _named_cases(folder, key)
+def read_cases(folder: Path, game: Game) -> list[Case]:
+    """Reads one scenario folder of unlocked script files."""
+    labels = Labels(folder, GAMES.index(game) + 1)
+    named = _first_game_cases(folder) if game.id == "aa1" else _named_cases(folder)
     cases = []
     for number, (title, files) in named:
         scenes = []
         for scene_id, label, path in files:
-            lines = read_lines(game.id, path, labels, key)
+            lines = read_lines(game.id, path, labels)
             if lines:
                 scenes.append(Scene(scene_id, label, f"sc{number}", title, lines, speaker_colors(lines)))
         cases.append(Case(title, scenes))
@@ -79,10 +79,10 @@ def _first_game_cases(folder: Path):
     return [(number, (names[number]["title"], found)) for number, found in files.items()]
 
 
-def _named_cases(folder: Path, key: ScriptKey):
+def _named_cases(folder: Path):
     """Case and scene names from the game's own list, matched to the script files in order."""
     listed: dict[str, list[str]] = defaultdict(list)
-    for section in parse_sections(key.open(folder / "sys_mes.mdt")):
+    for section in parse_sections((folder / "sys_mes.mdt").read_bytes()):
         if match := SCENE_NAME.fullmatch("\n".join(text for _, text in section.boxes)):
             scene = re.sub(r"\s+", "", match["scene"])
             listed[re.sub(r"\s+", "", match["case"])].append(f"{scene[:3]} {scene[3:]}")
@@ -105,9 +105,9 @@ def _named_cases(folder: Path, key: ScriptKey):
     return cases
 
 
-def read_lines(game_id: str, path: Path, labels: Labels, key: ScriptKey) -> list[ScriptLine]:
+def read_lines(game_id: str, path: Path, labels: Labels) -> list[ScriptLine]:
     match = SCRIPT_FILE.fullmatch(path.name)
-    blob = key.open(path)
+    blob = path.read_bytes()
     sections, entries = parse_sections(blob), entry_sections(blob)
     found = Investigation(game_id, match["stem"], entries)
     lines: list[ScriptLine] = []

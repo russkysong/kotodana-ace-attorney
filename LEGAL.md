@@ -12,7 +12,7 @@ A reader for the Japanese script of games you own. It keeps no script of its own
 
 ## What is not here
 
-No game script, no game pictures, no sound, no game files. No key for the Trilogy: the two values in `local/settings.toml` are yours to add, and are not part of this project in the repository or in any release.
+No game script, no game pictures, no sound, no game files. Nothing that unlocks the Trilogy: its unlocked files are yours to make and keep outside this project.
 
 Some of Capcom's short text does appear, because the reader needs the games' labels to show them: the case titles (`investigations/tables/cases.json`), the names of people and things (`data/ours/character_names.json`, `investigations/tables/object_names.json`) and the terms in the notes (`data/ours/glossary_*_ko.json`). No dialogue is stored here.
 
@@ -26,7 +26,7 @@ Read it, search it, save words from it, on your own computer, for your own study
 
 ## The Trilogy's lock
 
-The Trilogy's script files (`.mdt`) are encrypted by Capcom. The Investigations Collection's are not. To read the Trilogy you put its key in `local/settings.toml` yourself. The reader does not ship the key, look it up for you, or take it out of the game; it only uses the two values you type in.
+The Trilogy's script files (`.mdt`) are encrypted by Capcom. The Investigations Collection's are not. This project does not unlock them and contains nothing that does; to read the Trilogy you unlock its files yourself, with software this project does not supply, and put them in `local/decrypted/`.
 
 In some countries, opening a lock is a separate act from reading the work it guards, even on a copy you bought. Korea (저작권법 제104조의2) forbids opening it without authority and has no exception for private use. Japan (著作権法 第30条第1項第2号, 第113条第7項) keeps copies made by opening a lock out of the private-use exception and treats distributing the code that opens it as an infringement. The United States (17 U.S.C. §1201) forbids it, and none of the current exemptions covers reading a script. Whether any of that reaches you is yours to judge, and is why the Trilogy step is optional: skip it, and the Investigations Collection reads with no key and no lock at all.
 
