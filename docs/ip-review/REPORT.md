@@ -4,7 +4,7 @@ Repository: https://github.com/russkysong/kotodana-ace-attorney
 Reviewed: main branch, commits `e172366` and `c06cb0f` (2 commits, 2026-12-26).
 Question: is this project legal, could the owner be sued, and what does a version that is defensible look like?
 
-Not legal advice. A summary of what the statutes say and what the project should claim.
+Status (29 Dec 2026): the owner answered the open decisions. The P1 restructure is done on main (`907d99b`): `ScriptKey` and the AES code are gone, and the Trilogy reads unlocked files from `local/decrypted/`. The project relies on the takedown promise and is not contacting Capcom.
 
 ---
 
@@ -106,7 +106,7 @@ Realistic enforcement pattern: Capcom's usual move against Ace Attorney fan cont
 | **P2** | Keep `output/`, `local/`, `*.toml` out of git forever; publish no built pages, no "script downloads" | the copies stay private | discipline |
 | **P3** | One-paragraph licensing inquiry to Capcom (licensing window, not support) | would make it a licence instead of an argument; low odds, they say they won't answer rights questions | 30 min |
 
-### What P1 looks like concretely (not yet done)
+### What P1 looks like concretely (done, main `907d99b`)
 1. `trilogy/scripts.py`: delete `ScriptKey`; `open()` becomes `path.read_bytes()`.
 2. `build.py`: drop `script_key()`; for the Trilogy look in `local/decrypted/` for plaintext versions of `sc*_text.mdt`, `sys_mes.mdt`, `gsN_ba.bin`, `gsN_sel.bin`; if absent, print "Trilogy skipped: no unlocked files in local/decrypted".
 3. README, "Ace Attorney Trilogy": the container is `PBKDF2-HMAC-SHA1(password, salt, 1000 rounds, 32 bytes) → AES-128 key = first 16 bytes, IV = last 16; AES-128-CBC, PKCS#7 padding`. Facts about a format, not code.
@@ -121,7 +121,7 @@ If the owner prefers one-tap Trilogy, the fallback is to keep `ScriptKey` but is
 
 `kotodana-legal.patch` — 4 files, +70 / −5, verified to apply to a fresh clone of `main` (`git apply --check`, clean) and the HTML templates still substitute (`string.Template` checked on every `$name`).
 
-- **new `LEGAL.md`** — notice in the repo's own plain-English voice: whose work it is; what the project is; what is not here; the Capcom text that *is* here; what the user may do with built pages; the `data/ours` licence split; the Trilogy lock with a two-line statute summary (KR §104-2, JP §30(1)(ii) & §113(7), US §1201); screenshots; trademarks; the Nov 2025 guidelines; removal promise; "not legal advice".
+- **new `LEGAL.md`** — notice in the repo's own plain-English voice: whose work it is; what the project is; what is not here; the Capcom text that *is* here; what the user may do with built pages; the `data/ours` licence split; the Trilogy lock with a two-line statute summary (KR §104-2, JP §30(1)(ii) & §113(7), US §1201); screenshots; trademarks; the Nov 2025 guidelines; removal promise.
 - **`README.md`**
   - under the title: "An unofficial fan project: Capcom has not made it or approved it. [LEGAL.md] says what it claims and what it does not."
   - screenshot paragraph: "They are quoted only to show what the reader does; the text belongs to Capcom."

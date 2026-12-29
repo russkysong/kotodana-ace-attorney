@@ -1,6 +1,6 @@
 # Kotodana Ace Attorney — IP risk review package
 
-Hand-off for whoever does the work. Everything is plain text; nothing here is legal advice.
+Hand-off for whoever does the work. Everything is plain text.
 
 ## What is in this zip
 
