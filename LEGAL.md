@@ -45,7 +45,3 @@ Capcom published [Fan Content Guidelines](https://www.capcom-games.com/en/fan-co
 ## Removal
 
 This project will be taken down, or the part objected to removed, if Capcom asks. One person runs it; write through the repository's issues.
-
-## Not legal advice
-
-This file says what the project claims and what it does not claim. It is not legal advice to you.
